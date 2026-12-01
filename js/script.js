@@ -157,6 +157,10 @@
     "Abrir galería de Gamaderm": "Open Gamaderm gallery",
     "Abrir galería de Adorem": "Open Adorem gallery",
     "Más proyectos en Behance": "More projects on Behance",
+    "Proyecto destacado · Branding · 3D · Motion": "Featured project · Branding · 3D · Motion",
+    "Identidad, empaque 3D, campaña y spot para un perfume masculino inspirado en la pantera negra.":
+      "Identity, 3D packaging, campaign and spot for a men's fragrance inspired by the black panther.",
+    "Ver caso completo": "View full case study",
     "Árbol de competencias": "Competency Tree",
     "¿Dónde está Patricio?": "Where's Patricio?",
     "Saizen · Farmacéutico": "Saizen · Pharmaceutical",
