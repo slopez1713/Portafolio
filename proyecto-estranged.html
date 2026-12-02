@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ESTRANGED — IA generativa y automatización · Sergio López</title>
+<meta name="description" content="ESTRANGED: motion graphic sincronizado al beat, programado con IA. Análisis de audio, letra, planos y render automatizados. Proyecto de Sergio López.">
+<meta property="og:image" content="Imagenes/Estranged/monitor.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+<style>
+  /* Página de caso: ESTRANGED. Usa los colores y fuentes del portafolio, con el cian como único acento. */
+  :root { --gold: #3BE6EE; --gold-soft: rgba(59, 230, 238, .35); --serif: var(--body); }
+  body { background: #07090A; }
+  .cs-nav {
+    position: fixed; inset: 0 0 auto 0; z-index: 20;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 14px var(--gutter);
+    background: rgba(7, 9, 10, .72); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid rgba(59,230,238,.16);
+  }
+  .cs-nav img { height: 36px; width: 36px; object-fit: contain; display: block; filter: invert(1); }
+  .cs-back { font-family: var(--mono); font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--text); opacity: .8; }
+  .cs-back:hover { color: var(--gold); opacity: 1; }
+
+  .cs-hero { position: relative; height: 100svh; min-height: 560px; overflow: hidden; display: grid; align-items: end; }
+  .cs-hero video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .cs-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, #07090A 0%, #07090A00 45%); }
+  .cs-hero__txt { position: relative; z-index: 2; padding: 0 var(--gutter) clamp(36px, 7vh, 80px); }
+  .cs-kicker { font-family: var(--mono); font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: var(--gold); }
+  .cs-title { margin: 14px 0 0; font-family: var(--wide); font-weight: 400; font-size: clamp(30px, 6.6vw, 104px); letter-spacing: .12em; line-height: 1; color: #EAF4F5; }
+  .cs-sub { margin: 14px 0 0; font-family: var(--serif); font-size: clamp(22px, 2.4vw, 34px); color: #EAF4F5; opacity: .85; }
+
+  .cs-intro { display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(28px, 6vw, 96px); padding: clamp(56px, 10vh, 120px) var(--gutter); }
+  .cs-intro p { margin: 0 0 18px; font-size: clamp(17px, 1.35vw, 21px); line-height: 1.65; color: var(--text); opacity: .88; }
+  .cs-meta { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; align-content: start; }
+  .cs-meta li { border-top: 1px solid var(--gold-soft); padding-top: 12px; }
+  .cs-meta b { display: block; font-family: var(--mono); font-size: 11px; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); font-weight: 600; margin-bottom: 6px; }
+  .cs-meta span { font-size: 16px; color: var(--text); opacity: .9; }
+
+  .cs-block { padding: 0 var(--gutter) clamp(48px, 8vh, 96px); }
+  .cs-head { display: flex; align-items: baseline; gap: 18px; margin: 0 0 clamp(16px, 2.4vw, 28px); }
+  .cs-head span { font-family: var(--mono); font-size: 12px; letter-spacing: .2em; color: var(--gold); }
+  .cs-head h2 { margin: 0; font-family: var(--wide); font-weight: 400; font-size: clamp(18px, 2vw, 28px); letter-spacing: .2em; text-transform: uppercase; color: var(--text); }
+  .cs-lead { max-width: 820px; margin: 0 0 clamp(18px, 2.4vw, 30px); font-size: clamp(16px, 1.2vw, 19px); line-height: 1.6; color: var(--muted); }
+  .cs-img { display: block; width: 100%; height: auto; border-radius: 12px; background: #0d1012; }
+  .cs-stack { display: grid; gap: clamp(12px, 1.6vw, 22px); }
+  .cs-video { width: 100%; border-radius: 12px; display: block; background: #000; }
+  .cs-note { margin-top: 14px; font-size: 13px; color: var(--muted); letter-spacing: .02em; }
+
+  .cs-end { text-align: center; padding: clamp(60px, 12vh, 140px) var(--gutter); border-top: 1px solid var(--line); }
+  .cs-end p { margin: 0 0 26px; font-family: var(--serif); font-size: clamp(26px, 3vw, 44px); color: #EAF4F5; }
+  .cs-end .btn-line { justify-self: center; margin: 0 8px 12px; }
+  .cs-end .btn-line:hover { border-color: var(--gold); color: var(--gold); }
+
+  [data-in] { opacity: 0; transform: translateY(24px); transition: opacity .8s var(--ease-out), transform .8s var(--ease-out); }
+  [data-in].is-in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) { [data-in] { opacity: 1; transform: none; transition: none; } }
+  @media (max-width: 820px) { .cs-intro { grid-template-columns: 1fr; } .cs-title { letter-spacing: .06em; } }
+
+  /* Celular / pantallas verticales: el video se ve completo (16:9) y el título va debajo */
+  @media (max-aspect-ratio: 1/1) {
+    .cs-hero { height: auto; min-height: 0; display: block; padding-top: 64px; }
+    .cs-hero video { position: relative; inset: auto; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+    .cs-hero::after { display: none; }
+    .cs-hero__txt { padding-top: 26px; }
+  }
+
+  /* Portada: la interfaz se ve completa y el título va debajo, sin taparla */
+  .cs-hero { height: auto; min-height: 0; display: block; padding-top: 65px; }
+  .cs-hero video { position: relative; inset: auto; display: block; height: auto; max-height: 72svh; aspect-ratio: 16 / 9; object-fit: contain; background: #000; }
+  .cs-hero::after { display: none; }
+  .cs-hero__txt { padding-top: 26px; padding-bottom: 0; }
+
+  /* Flujo: lista de pasos con la herramienta de cada uno */
+  .fl { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  .fl li { display: grid; grid-template-columns: 56px minmax(0, 1fr) minmax(0, 1.6fr) minmax(0, .9fr); gap: 20px; align-items: baseline; padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .fl i { font-family: var(--mono); font-style: normal; font-size: 12px; color: var(--gold); }
+  .fl b { font-weight: 600; font-size: 18px; color: var(--text); }
+  .fl span { font-size: 16px; line-height: 1.55; color: var(--muted); }
+  .fl em { font-family: var(--mono); font-style: normal; font-size: 12px; letter-spacing: .06em; color: var(--text); opacity: .85; text-align: right; }
+  .roles { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 5vw, 80px); }
+  .roles h3 { margin: 0 0 12px; font-size: 18px; font-weight: 600; color: var(--text); }
+  .roles ul { margin: 0; padding: 0; list-style: none; }
+  .roles li { padding: 12px 0; border-top: 1px solid var(--line); font-size: 16px; line-height: 1.55; color: var(--muted); }
+  .vers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 2.4vw, 36px); }
+  .vers figure { margin: 0; }
+  .vers video { display: block; width: 100%; aspect-ratio: 9 / 16; border-radius: 12px; background: #000; }
+  .vers figcaption { margin-top: 14px; font-size: 15px; line-height: 1.55; color: var(--muted); }
+  .vers figcaption b { display: block; color: var(--text); }
+  .datos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0; border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+  .datos div { display: flex; flex-direction: column-reverse; gap: 10px; padding: clamp(18px, 2.4vw, 36px); border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .datos dd { margin: 0; font-family: var(--wide); font-size: clamp(26px, 3.4vw, 54px); line-height: 1; color: var(--text); }
+  .datos dt { font-size: 14px; color: var(--muted); }
+  @media (max-width: 820px) {
+    .fl li { grid-template-columns: 40px minmax(0, 1fr); gap: 6px 12px; }
+    .fl span, .fl em { grid-column: 2; text-align: left; }
+    .roles { grid-template-columns: 1fr; }
+    .datos { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 560px) { .vers { grid-template-columns: 1fr; } .vers figure { max-width: 340px; margin-inline: auto; } }
+</style>
+</head>
+<body>
+
+<nav class="cs-nav" aria-label="Proyecto">
+  <a href="index.html" aria-label="Inicio"><img src="logo/Logo%20(1).png" alt=""></a>
+  <a class="cs-back" href="index.html#proyectos">← Volver a proyectos</a>
+</nav>
+
+<header class="cs-hero">
+  <video src="Imagenes/Estranged/monitor.mp4" poster="Imagenes/Estranged/monitor.jpg" autoplay muted loop playsinline aria-label="Recreación animada del proceso: línea de tiempo, composición y cursores de cada tarea"></video>
+  <div class="cs-hero__txt">
+    <div class="cs-kicker">IA generativa · Automatización · Motion</div>
+    <h1 class="cs-title">ESTRANGED</h1>
+    <p class="cs-sub">Un motion graphic que se edita con código.</p>
+  </div>
+</header>
+
+<section class="cs-intro">
+  <div data-in>
+    <p>El punto de partida fue un recorte de 29,7 segundos de una canción y una idea: un video vertical donde cada cambio de imagen cae en el beat y la cámara nunca se detiene.</p>
+    <p>En lugar de marcar cada corte a mano, armé un flujo con IA que analiza el audio, mide la letra, organiza los planos y programa la animación. Yo dirigí, corregí y aprobé cada versión.</p>
+  </div>
+  <ul class="cs-meta" data-in>
+    <li><b>Rol</b><span>Concepto, dirección de arte y dirección del flujo con IA</span></li>
+    <li><b>Entregables</b><span>Video vertical 1080×1920 a 60 fps · Recreación del proceso en 1920×1080</span></li>
+    <li><b>Herramientas</b><span>Claude · Remotion · faster-whisper · librosa</span></li>
+    <li><b>Año</b><span>2026 · Ejercicio personal</span></li>
+  </ul>
+</section>
+
+<section class="cs-block">
+  <div class="cs-head" data-in><span>01</span><h2>Flujo</h2></div>
+  <p class="cs-lead" data-in>Del audio al archivo final, paso a paso. Si cambia el audio, el flujo se repite en lugar de empezar de cero.</p>
+  <ol class="fl" data-in>
+    <li><i>01</i><b>Audio</b><span>Se lee el recorte original sin modificarlo.</span><em>Python</em></li>
+    <li><i>02</i><b>Beats</b><span>Se detectan los golpes y se convierten en puntos de corte.</span><em>librosa</em></li>
+    <li><i>03</i><b>Letra</b><span>Se mide en qué segundo suena cada palabra.</span><em>faster-whisper</em></li>
+    <li><i>04</i><b>Planos</b><span>Se elige un plano para cada corte y se alterna color con blanco y negro.</span><em>Claude + mi revisión</em></li>
+    <li><i>05</i><b>Animación</b><span>Cámara, tipografía, reproductor y cierre con logo, escritos como componentes.</span><em>Claude + Remotion</em></li>
+    <li><i>06</i><b>Render</b><span>Se exporta a 60 fps y se verifica duración, fotogramas y audio.</span><em>Remotion</em></li>
+  </ol>
+</section>
+
+<section class="cs-block">
+  <div class="cs-head" data-in><span>02</span><h2>Mi papel</h2></div>
+  <div class="roles">
+    <div data-in>
+      <h3>Lo que decidí yo</h3>
+      <ul>
+        <li>La idea, la canción, el formato y las referencias.</li>
+        <li>Cuándo aparece la letra y cuándo respira la imagen.</li>
+        <li>El tratamiento de color y el cierre con mi logo.</li>
+        <li>Las correcciones y la aprobación de cada versión.</li>
+      </ul>
+    </div>
+    <div data-in>
+      <h3>Lo que hizo la IA</h3>
+      <ul>
+        <li>Analizar el audio y encontrar los beats.</li>
+        <li>Transcribir y medir la letra.</li>
+        <li>Escribir el código de las escenas.</li>
+        <li>Renderizar y comprobar cada archivo.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="cs-block">
+  <div class="cs-head" data-in><span>03</span><h2>Iteraciones</h2></div>
+  <p class="cs-lead" data-in>Tres versiones, cada una a partir de mis correcciones sobre la anterior.</p>
+  <div class="vers">
+    <figure data-in><video src="Imagenes/Estranged/v1.mp4" poster="Imagenes/Estranged/v1.jpg" controls muted loop playsinline preload="none" aria-label="Versión 1"></video><figcaption><b>Versión 1</b>Primer montaje de 21 s sobre los beats.</figcaption></figure>
+    <figure data-in><video src="Imagenes/Estranged/v2.mp4" poster="Imagenes/Estranged/v2.jpg" controls muted loop playsinline preload="none" aria-label="Versión 2"></video><figcaption><b>Versión 2</b>29,7 s, nueva dirección visual y letra en momentos cortos.</figcaption></figure>
+    <figure data-in><video src="Imagenes/Estranged/v3.mp4" poster="Imagenes/Estranged/v3.jpg" controls muted loop playsinline preload="none" aria-label="Versión 3"></video><figcaption><b>Versión 3</b>Planos menos repetidos, color alternado y cierre con logo.</figcaption></figure>
+  </div>
+</section>
+
+<section class="cs-block">
+  <div class="cs-head" data-in><span>04</span><h2>En datos</h2></div>
+  <dl class="datos" data-in>
+    <div><dt>beats detectados</dt><dd>46</dd></div>
+    <div><dt>planos elegidos</dt><dd>31</dd></div>
+    <div><dt>escenas programadas</dt><dd>20</dd></div>
+    <div><dt>fotogramas</dt><dd>1782</dd></div>
+  </dl>
+  <p class="cs-note" data-in>Interfaz recreada. Proceso real: Claude, Remotion, faster-whisper y librosa. Ejercicio personal sin fines comerciales, presentado sin audio; la canción y el video musical pertenecen a sus titulares (Guns N' Roses).</p>
+</section>
+
+<!-- Pendiente: sección "05 Proceso" con la grabación subtitulada de Sergio -->
+
+<section class="cs-end">
+  <p>¿Te gustó el proyecto? Hablemos.</p>
+  <a class="btn-line" href="index.html#contacto">Contacto</a>
+  <a class="btn-line" href="index.html#proyectos">Ver más proyectos</a>
+</section>
+
+<footer class="footer">
+  <span class="footer__logo" aria-hidden="true"></span>
+  <p>© 2026 Sergio López · Diseñador gráfico</p>
+</footer>
+
+<script>
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll("[data-in]").forEach(el => io.observe(el));
+
+  // con "reducir movimiento" activo, el video de portada queda en pausa
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) document.querySelectorAll("video[autoplay]").forEach(v => { v.autoplay = false; v.pause(); });
+</script>
+</body>
+</html>
