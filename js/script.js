@@ -94,6 +94,10 @@
     });
   }
 
+  // Con "reducir movimiento" activo, los videos de las tarjetas quedan en su imagen fija
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches)
+    document.querySelectorAll(".feat__media video").forEach(v => { v.autoplay = false; v.pause(); });
+
   // 2b'''. Copiar el correo al portapapeles
   document.querySelectorAll("[data-copy]").forEach(btn => {
     const label = btn.textContent;
@@ -196,6 +200,15 @@
     "Afiche": "Poster", "Redes": "Social media", "Leyenda": "Legend", "Vinilo": "Vinyl", "Empaque": "Packaging",
     "Sello discográfico": "Record label", "Branding · 3D": "Branding · 3D",
     "Abrir galería de Noxpirin": "Open Noxpirin gallery", "Abrir galería de Gamaderm": "Open Gamaderm gallery", "Abrir galería de Adorem": "Open Adorem gallery",
+    // IA generativa y automatización
+    "IA y automatización": "AI & automation",
+    "Flujos con IA que automatizan tareas de diseño, video y motion: del análisis al render, con dirección y criterio humano.":
+      "AI workflows that automate design, video and motion tasks: from analysis to render, with human direction and judgment.",
+    "IA generativa y automatización": "Generative AI & automation",
+    "IA generativa · Automatización · Motion": "Generative AI · Automation · Motion",
+    "De un recorte de 29,7 s a un motion graphic sincronizado al beat, programado con IA.":
+      "From a 29.7 s clip to a beat-synced motion graphic, coded with AI.",
+    "Recreación animada del proceso de edición de ESTRANGED": "Animated recreation of the ESTRANGED editing process",
     // Galería
     "Cerrar galería": "Close gallery",
     "Pieza anterior": "Previous piece",
