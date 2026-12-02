@@ -25,7 +25,7 @@
   .cs-back:hover { color: var(--gold); opacity: 1; }
 
   
-  .cs-intro { display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(28px, 6vw, 96px); padding: clamp(56px, 10vh, 120px) var(--gutter); }
+  .cs-intro { display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(28px, 6vw, 96px); padding: clamp(40px, 7vh, 80px) var(--gutter); }
   .cs-intro p { margin: 0 0 18px; font-size: clamp(17px, 1.35vw, 21px); line-height: 1.65; color: var(--text); opacity: .88; }
   .cs-meta { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; align-content: start; }
   .cs-meta li { border-top: 1px solid var(--gold-soft); padding-top: 12px; }
@@ -54,12 +54,12 @@
 
   /* Portada con el color de la marca y su logo */
   .cs-hero {
-    position: relative; min-height: 78svh; display: grid; align-content: end;
-    padding: 110px var(--gutter) clamp(40px, 8vh, 90px);
+    position: relative; display: grid; align-content: end;
+    padding: clamp(110px, 16vh, 150px) var(--gutter) clamp(28px, 5vh, 56px);
     background: radial-gradient(120% 90% at 85% 10%, var(--brand-2) 0%, var(--brand-1) 55%, #07090A 100%);
     overflow: hidden;
   }
-  .cs-hero::after { content: ""; position: absolute; inset: auto 0 0 0; height: 40%; background: linear-gradient(0deg, #07090A, #07090A00); pointer-events: none; }
+  .cs-hero::after { content: ""; position: absolute; inset: auto 0 0 0; height: 30%; background: linear-gradient(0deg, #07090A, #07090A00); pointer-events: none; }
   .cs-hero > * { position: relative; z-index: 1; }
   .cs-logo { display: block; width: min(620px, 78vw); height: auto; margin: 18px 0 0; filter: drop-shadow(0 18px 40px rgba(0,0,0,.35)); }
   .cs-logo--tall { width: min(420px, 62vw); }
