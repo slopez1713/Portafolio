@@ -82,3 +82,15 @@ button.feat:focus-visible { outline: 2px solid var(--cyan); outline-offset: 4px;
 .feat__name--logo { display: block; line-height: 0; text-shadow: none; }
 .feat__name--logo img { display: block; width: auto; max-width: 100%; height: clamp(46px, 5.2vw, 84px); }
 .feat__name--tall img { height: clamp(84px, 9vw, 140px); }
+
+/* ---------- IA GENERATIVA Y AUTOMATIZACIÓN ---------- */
+/* el sexto servicio ocupa la fila completa y cierra la cuadrícula */
+.service--wide { grid-column: 1 / -1; min-height: 0; }
+.feat__media video { display: block; width: 100%; height: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: transform 700ms var(--ease-out); }
+.feat:hover .feat__media video { transform: scale(1.04); }
+.feat--estranged { background: linear-gradient(120deg, #0B1C20, #07090A); border-color: rgba(59, 230, 238, 0.28); }
+.feat--estranged .feat__name { font-family: var(--wide); font-size: clamp(26px, 2.9vw, 46px); letter-spacing: 0.06em; color: #FFFFFF; }
+.feat--estranged .feat__tag { color: #3BE6EE; }
+.feat--estranged .feat__cta { border-color: rgba(59, 230, 238, 0.65); }
+.feat--estranged:hover { border-color: rgba(59, 230, 238, 0.55); }
+.feat--estranged:hover .feat__cta { background: #3BE6EE; color: #07090A; }
