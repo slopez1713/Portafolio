@@ -917,3 +917,10 @@ a, button, [role="button"], label, select, .reel__btn, .lb__thumb {
 .feat--sua .feat__cta { border-color: rgba(226, 185, 90, 0.7); }
 .feat--sua:hover .feat__cta { background: #E2B95A; color: #0F1226; }
 @media (max-width: 820px) { .feat--sua .feat__media { order: 0; } }
+
+/* Tarjeta destacada de AFLUENTE: acento coral/oro sobre índigo */
+.feat--afluente { background: linear-gradient(120deg, #1B2366, #141B4E); border-color: rgba(235, 123, 87, 0.35); }
+.feat--afluente .feat__name { font-family: "Anton", Impact, sans-serif; font-weight: 400; letter-spacing: 0.06em; color: #F4EAD5; text-shadow: 0.04em 0.04em 0 #EB7B57; }
+.feat--afluente .feat__tag { color: #EDB65A; }
+.feat--afluente .feat__cta { border-color: rgba(235, 123, 87, 0.8); }
+.feat--afluente:hover .feat__cta { background: #EB7B57; color: #141B4E; }
