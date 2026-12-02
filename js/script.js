@@ -202,12 +202,12 @@
     "Abrir galería de Noxpirin": "Open Noxpirin gallery", "Abrir galería de Gamaderm": "Open Gamaderm gallery", "Abrir galería de Adorem": "Open Adorem gallery",
     // IA generativa y automatización
     "IA y automatización": "AI & automation",
-    "Flujos con IA que automatizan tareas de diseño, video y motion: del análisis al render, con dirección y criterio humano.":
-      "AI workflows that automate design, video and motion tasks: from analysis to render, with human direction and judgment.",
+    "Dirección de arte y diseño de motion con flujos de IA: yo pongo la idea y el criterio, la herramienta ejecuta lo repetitivo.":
+      "Art direction and motion design with AI workflows: I bring the idea and the judgment, the tool handles the repetitive work.",
     "IA generativa y automatización": "Generative AI & automation",
-    "IA generativa · Automatización · Motion": "Generative AI · Automation · Motion",
-    "De un recorte de 29,7 s a un motion graphic sincronizado al beat, programado con IA.":
-      "From a 29.7 s clip to a beat-synced motion graphic, coded with AI.",
+    "Dirección de arte · Diseño de motion · IA": "Art direction · Motion design · AI",
+    "Mi lectura visual de una canción sobre la distancia: concepto, dirección de arte y diseño de motion.":
+      "My visual reading of a song about distance: concept, art direction and motion design.",
     "Recreación animada del proceso de edición de ESTRANGED": "Animated recreation of the ESTRANGED editing process",
     // Galería
     "Cerrar galería": "Close gallery",
