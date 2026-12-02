@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&family=Space+Grotesk:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500&family=Bitter:wght@800&family=Anton&display=swap">
 <link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/galeria.css">
 </head>
 <body>
 <script>document.documentElement.classList.add("js")</script>
@@ -193,6 +194,44 @@
 <section class="work" id="proyectos" aria-labelledby="work-title">
   <h2 class="work__title" id="work-title" data-reveal>Proyectos</h2>
 
+  <!-- Galería móvil: se desplaza sola de lado, en bucle, y se detiene al pasar el mouse.
+       Para añadir una pieza, copia una línea. Tamaños: --big (2x2), --tall (alta), --wide (ancha) o ninguno.
+       Las de Noxpirin, Gamaderm y Adorem son botones que abren su galería. -->
+  <div class="hgal" aria-label="Galería de proyectos">
+    <div class="hgal__stick">
+      <div class="hgal__head">
+        <p class="hgal__lead">Un recorrido por mis proyectos: proyectos personales, farmacéutico y Behance.</p>
+      </div>
+      <div class="hgal__viewport">
+      <div class="hgal__track">
+        <div class="hgal__group">
+      <a class="hgal__item hgal__item--big" href="proyecto-pardus.html"><img src="Imagenes/Pardus/cover.jpg" alt="PARDUS" loading="lazy"><span class="hgal__label"><b>PARDUS</b><i>Proyecto personal</i></span></a>
+      <a class="hgal__item hgal__item--tall" href="proyecto-sua.html"><img src="Imagenes/Sua/latas.jpg" alt="SUA" loading="lazy"><span class="hgal__label"><b>SUA</b><i>Proyecto personal</i></span></a>
+      <a class="hgal__item hgal__item--wide" href="proyecto-afluente.html"><img src="Imagenes/Afluente/cover.jpg" alt="AFLUENTE" loading="lazy"><span class="hgal__label"><b>AFLUENTE</b><i>Proyecto personal</i></span></a>
+      <button class="hgal__item reel__btn" type="button" data-brand="Noxpirin" aria-label="Abrir galería de Noxpirin"><img src="Imagenes/_galeria/noxpirin-4.jpg" alt="" loading="lazy"><span class="hgal__label"><b>Noxpirin</b><i>Farmacéutico</i></span></button>
+      <a class="hgal__item hgal__item--wide" href="https://www.behance.net/gallery/234054349/Diseno-UXUI-Arbol-de-competencias" target="_blank" rel="noopener"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/5ee004234054349.Y3JvcCw5MjAsNzIwLDE4MCww.gif" alt="Árbol de competencias" loading="lazy"><span class="hgal__label"><b>Árbol de competencias</b><i>Behance</i></span></a>
+      <button class="hgal__item hgal__item--tall reel__btn" type="button" data-brand="Gamaderm" aria-label="Abrir galería de Gamaderm"><img src="Imagenes/_galeria/gamaderm-5.jpg" alt="" loading="lazy"><span class="hgal__label"><b>Gamaderm</b><i>Farmacéutico</i></span></button>
+      <a class="hgal__item" href="proyecto-pardus.html"><img src="Imagenes/Pardus/poster.jpg" alt="PARDUS" loading="lazy"><span class="hgal__label"><b>PARDUS</b><i>Proyecto personal</i></span></a>
+      <button class="hgal__item hgal__item--wide reel__btn" type="button" data-brand="Adorem" aria-label="Abrir galería de Adorem"><img src="Imagenes/_galeria/adorem-3.jpg" alt="" loading="lazy"><span class="hgal__label"><b>Adorem</b><i>Farmacéutico</i></span></button>
+      <a class="hgal__item hgal__item--big" href="proyecto-afluente.html"><img src="Imagenes/Afluente/vinilo.jpg" alt="AFLUENTE" loading="lazy"><span class="hgal__label"><b>AFLUENTE</b><i>Proyecto personal</i></span></a>
+      <a class="hgal__item" href="https://www.behance.net/gallery/226646361/Donde-esta-patricio" target="_blank" rel="noopener"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/706143226646361.Y3JvcCw0MTQyLDMyNDAsODEwLDA.png" alt="¿Dónde está Patricio?" loading="lazy"><span class="hgal__label"><b>¿Dónde está Patricio?</b><i>Behance</i></span></a>
+      <a class="hgal__item hgal__item--tall" href="proyecto-sua.html"><img src="Imagenes/Sua/redes.jpg" alt="SUA" loading="lazy"><span class="hgal__label"><b>SUA</b><i>Proyecto personal</i></span></a>
+      <button class="hgal__item hgal__item--tall reel__btn" type="button" data-brand="Noxpirin" aria-label="Abrir galería de Noxpirin"><img src="Imagenes/_galeria/noxpirin-3.jpg" alt="" loading="lazy"><span class="hgal__label"><b>Noxpirin</b><i>Farmacéutico</i></span></button>
+      <a class="hgal__item hgal__item--wide" href="https://www.behance.net/gallery/204696861/Dficit-de-Hormona-de-crecimiento" target="_blank" rel="noopener"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/6a86d6204696861.Y3JvcCwxMzgwLDEwODAsMjcwLDA.jpg" alt="Saizen" loading="lazy"><span class="hgal__label"><b>Saizen</b><i>Behance</i></span></a>
+      <a class="hgal__item" href="proyecto-pardus.html"><img src="Imagenes/Pardus/producto.jpg" alt="PARDUS" loading="lazy"><span class="hgal__label"><b>PARDUS</b><i>Proyecto personal</i></span></a>
+      <button class="hgal__item hgal__item--wide reel__btn" type="button" data-brand="Gamaderm" aria-label="Abrir galería de Gamaderm"><img src="Imagenes/_galeria/gamaderm-8.jpg" alt="" loading="lazy"><span class="hgal__label"><b>Gamaderm</b><i>Farmacéutico</i></span></button>
+      <a class="hgal__item" href="https://www.behance.net/gallery/120141379/NEO" target="_blank" rel="noopener"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/3da1db120141379.Y3JvcCwzMjYwLDI1NTAsMTYsMA.jpg" alt="NEO" loading="lazy"><span class="hgal__label"><b>NEO</b><i>Behance</i></span></a>
+      <button class="hgal__item hgal__item--tall reel__btn" type="button" data-brand="Adorem" aria-label="Abrir galería de Adorem"><img src="Imagenes/_galeria/adorem-2.jpg" alt="" loading="lazy"><span class="hgal__label"><b>Adorem</b><i>Farmacéutico</i></span></button>
+      <a class="hgal__item" href="proyecto-afluente.html"><img src="Imagenes/Afluente/afiche.jpg" alt="AFLUENTE" loading="lazy"><span class="hgal__label"><b>AFLUENTE</b><i>Proyecto personal</i></span></a>
+      <a class="hgal__item" href="proyecto-sua.html"><img src="Imagenes/Sua/leyenda-oro.jpg" alt="SUA" loading="lazy"><span class="hgal__label"><b>SUA</b><i>Proyecto personal</i></span></a>
+        </div>
+      </div>
+      </div>
+    </div>
+  </div>
+
+  <p class="work__group" data-reveal>Proyectos personales</p>
+
   <!-- Proyecto destacado: abre la página del caso completo -->
   <a class="feat" href="proyecto-pardus.html" data-reveal>
     <span class="feat__media">
@@ -230,16 +269,48 @@
     </span>
   </a>
 
-  <div class="work__rows">
-    <!-- Una pieza vertical por marca; al hacer clic se abre la galería de esa marca.
-         Formato "Marca:archivo" (archivo en Imagenes/_carrusel/). Las galerías están en el script (GALERIAS). -->
-    <div class="reel"
-         data-images="Noxpirin:noxpirin-3.jpg Gamaderm:gamaderm-5.jpg Adorem:adorem-2.jpg"></div>
-  </div>
+  <p class="work__group" data-reveal>Farmacéutico</p>
+
+  <!-- Marcas farmacéuticas: mismo formato que PARDUS; "Ver proyecto" abre su galería (GALERIAS en el script) -->
+  <button class="feat feat--nox reel__btn" type="button" data-brand="Noxpirin" data-reveal>
+    <span class="feat__media">
+      <img src="Imagenes/_galeria/noxpirin-4.jpg" alt="Empaques de Noxpirin Noche en escena verde" loading="lazy">
+    </span>
+    <span class="feat__txt">
+      <span class="feat__tag">Farmacéutico · Campaña · Render 3D</span>
+      <span class="feat__name feat__name--logo"><img src="Imagenes/logos-marcas/noxpirin.png" alt="Noxpirin" width="640" height="154"></span>
+      <span class="feat__desc">Campaña "Descansa mejor, despierta renovado": key visual, banners, piezas de exterior y renders 3D del empaque.</span>
+      <span class="feat__cta">Ver proyecto</span>
+    </span>
+  </button>
+
+  <button class="feat feat--gama reel__btn" type="button" data-brand="Gamaderm" data-reveal>
+    <span class="feat__media">
+      <img src="Imagenes/_galeria/gamaderm-8.jpg" alt="Champú Gamaderm con su personaje sobre podios morados" loading="lazy">
+    </span>
+    <span class="feat__txt">
+      <span class="feat__tag">Farmacéutico · Campaña · Personaje</span>
+      <span class="feat__name feat__name--logo"><img src="Imagenes/logos-marcas/gamaderm.png" alt="Gamaderm" width="640" height="172"></span>
+      <span class="feat__desc">Campaña "Despídete de los piojos": personaje ilustrado, key visual, piezas de exterior y renders 3D del producto.</span>
+      <span class="feat__cta">Ver proyecto</span>
+    </span>
+  </button>
+
+  <button class="feat feat--adorem reel__btn" type="button" data-brand="Adorem" data-reveal>
+    <span class="feat__media">
+      <img src="Imagenes/_galeria/adorem-4.jpg" alt="Cajas de Adorem Baby sobre fondo verde suave" loading="lazy">
+    </span>
+    <span class="feat__txt">
+      <span class="feat__tag">Farmacéutico · Campaña · Render 3D</span>
+      <span class="feat__name feat__name--logo feat__name--tall"><img src="Imagenes/logos-marcas/adorem.png" alt="Adorem Baby" width="640" height="265"></span>
+      <span class="feat__desc">Campaña "Alivio suave, confianza real" para la línea infantil: key visual, banners, exterior y renders 3D.</span>
+      <span class="feat__cta">Ver proyecto</span>
+    </span>
+  </button>
 
   <!-- Proyectos de Behance: las portadas se cargan desde Behance; cada tarjeta abre el proyecto -->
   <div class="bh">
-    <h3 class="bh__title" data-reveal>Más proyectos en Behance</h3>
+    <p class="work__group" data-reveal>Behance</p>
     <ul class="bh__grid">
       <li data-reveal><a class="bh__card" href="https://www.behance.net/gallery/234054349/Diseno-UXUI-Arbol-de-competencias" target="_blank" rel="noopener"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/5ee004234054349.Y3JvcCw5MjAsNzIwLDE4MCww.gif" alt="" loading="lazy"><span class="bh__tag">UX/UI</span><span class="bh__name">Árbol de competencias</span></a></li>
       <li data-reveal><a class="bh__card" href="https://www.behance.net/gallery/226646361/Donde-esta-patricio" target="_blank" rel="noopener"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/706143226646361.Y3JvcCw0MTQyLDMyNDAsODEwLDA.png" alt="" loading="lazy"><span class="bh__tag">Arte 3D</span><span class="bh__name">¿Dónde está Patricio?</span></a></li>
@@ -344,5 +415,6 @@
 
 
 <script src="js/script.js"></script>
+<script src="js/galeria.js"></script>
 </body>
 </html>
