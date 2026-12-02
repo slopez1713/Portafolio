@@ -1,0 +1,108 @@
+/* ---------- GALERÍA MÓVIL: el scroll vertical desplaza de lado todos los proyectos ---------- */
+/* .work recortaba con overflow:hidden, que impide que la galería se quede fija (sticky) */
+.work { overflow: clip; }
+
+.hgal { margin-bottom: clamp(40px, 8vh, 96px); }
+.hgal__stick { display: flex; flex-direction: column; gap: clamp(16px, 3vh, 28px); }
+.hgal__head { padding: 0 var(--gutter); }
+.hgal__lead { margin: 0; max-width: 46ch; font-size: clamp(14px, 1vw, 16px); line-height: 1.6; color: var(--muted); }
+
+/* la cinta: dos copias iguales una tras otra; se corre la mitad y vuelve a empezar sin corte */
+.hgal__viewport {
+  overflow: hidden; padding-block: 6px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+          mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+}
+.hgal__track { display: flex; width: max-content; animation: hgal-loop var(--dur, 90s) linear infinite; }
+.hgal__viewport:hover .hgal__track,
+.hgal__viewport:focus-within .hgal__track { animation-play-state: paused; }
+@keyframes hgal-loop { to { transform: translate3d(-50%, 0, 0); } }
+.hgal__group {
+  display: grid; grid-auto-flow: column dense;
+  grid-template-rows: repeat(2, clamp(130px, 26vh, 270px));
+  grid-auto-columns: clamp(130px, 15vw, 250px);
+  gap: 14px; padding-right: 14px;
+}
+.hgal__item {
+  position: relative; display: block; overflow: hidden; padding: 0;
+  border: 1px solid var(--line); border-radius: 8px; background: var(--paper-2);
+  color: inherit; font: inherit; text-align: left; cursor: pointer;
+  transition: border-color 300ms var(--ease-out);
+}
+.hgal__item--big  { grid-row: span 2; grid-column: span 2; }
+.hgal__item--tall { grid-row: span 2; }
+.hgal__item--wide { grid-column: span 2; }
+.hgal__item img {
+  display: block; width: 100%; height: 100%; object-fit: cover;
+  transform: scale(1.06); transition: transform 900ms var(--ease-out);
+}
+.hgal__item:hover img, .hgal__item:focus-visible img { transform: scale(1); }
+.hgal__item:hover, .hgal__item:focus-visible { border-color: rgba(59, 230, 238, 0.55); outline: none; }
+/* etiqueta: marca + categoría; en pantallas táctiles siempre visible */
+.hgal__label {
+  position: absolute; left: 10px; bottom: 10px; right: 10px;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px;
+  opacity: 0; transform: translateY(6px);
+  transition: opacity 300ms, transform 300ms var(--ease-out);
+}
+.hgal__label b, .hgal__label i {
+  padding: 5px 10px; border-radius: 999px; font-style: normal;
+  background: rgba(2, 8, 11, 0.78); border: 1px solid var(--line); backdrop-filter: blur(4px);
+  font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase;
+}
+.hgal__label b { font-weight: 600; color: var(--text); }
+.hgal__label i { color: var(--cyan); }
+.hgal__item:hover .hgal__label, .hgal__item:focus-visible .hgal__label { opacity: 1; transform: none; }
+@media (hover: none) { .hgal__label { opacity: 1; transform: none; } }
+
+/* sin animaciones: la cinta queda quieta y se recorre a mano */
+@media (prefers-reduced-motion: reduce) {
+  .hgal__viewport { overflow-x: auto; }
+  .hgal__track { animation: none; }
+  .hgal__group[aria-hidden] { display: none; }
+}
+
+/* ---------- TARJETAS DE MARCAS (Noxpirin, Gamaderm, Adorem): mismo formato que PARDUS ---------- */
+button.feat {
+  width: calc(100% - var(--gutter) * 2); padding: 0; font: inherit; text-align: left; cursor: pointer;
+}
+button.feat:focus-visible { outline: 2px solid var(--cyan); outline-offset: 4px; }
+.work__group {
+  margin: clamp(48px, 7vw, 96px) var(--gutter) clamp(20px, 2.4vw, 32px);
+  display: flex; align-items: center; gap: 18px;
+  font-size: 12px; letter-spacing: 0.28em; text-transform: uppercase; color: var(--muted);
+}
+.work__group::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+
+/* Noxpirin: verde y azul noche */
+.feat--nox { background: linear-gradient(120deg, #0E2A52, #0A1D3A); border-color: rgba(52, 178, 92, 0.35); }
+.feat--nox .feat__name { font-family: var(--body); font-weight: 700; letter-spacing: 0.04em; color: #FFFFFF; text-shadow: 0.05em 0.05em 0 #2DA853; }
+.feat--nox .feat__tag { color: #5FD484; }
+.feat--nox .feat__cta { border-color: rgba(95, 212, 132, 0.75); }
+.feat--nox:hover { border-color: rgba(95, 212, 132, 0.6); }
+.feat--nox:hover .feat__cta { background: #2DA853; color: #0A1D3A; }
+
+/* Gamaderm: morado y amarillo; imagen a la derecha */
+.feat--gama { background: linear-gradient(120deg, #3A1F63, #26133F); border-color: rgba(246, 209, 43, 0.3); }
+.feat--gama .feat__media { order: 2; }
+.feat--gama .feat__name { font-family: "Bitter", Georgia, serif; font-weight: 800; font-style: italic; letter-spacing: 0.02em; color: #F6D12B; text-shadow: 0.04em 0.04em 0 #1D3E91; }
+.feat--gama .feat__tag { color: #C9A6F2; }
+.feat--gama .feat__cta { border-color: rgba(246, 209, 43, 0.7); }
+.feat--gama:hover { border-color: rgba(246, 209, 43, 0.6); }
+.feat--gama:hover .feat__cta { background: #F6D12B; color: #26133F; }
+@media (max-width: 820px) { .feat--gama .feat__media { order: 0; } }
+
+/* Adorem Baby: verde suave */
+.feat--adorem { background: linear-gradient(120deg, #0F4A2B, #0A331E); border-color: rgba(160, 230, 190, 0.3); }
+.feat--adorem .feat__name { font-family: var(--body); font-weight: 700; letter-spacing: 0.02em; color: #FFFFFF; }
+.feat--adorem .feat__name small { margin-left: 0.4em; padding: 0.12em 0.5em; border-radius: 999px; background: #FFFFFF; color: #1E5BB8; font-size: 0.32em; letter-spacing: 0.1em; vertical-align: middle; }
+.feat--adorem .feat__tag { color: #9FE6BD; }
+.feat--adorem .feat__cta { border-color: rgba(159, 230, 189, 0.75); }
+.feat--adorem:hover { border-color: rgba(159, 230, 189, 0.6); }
+.feat--adorem:hover .feat__cta { background: #9FE6BD; color: #0A331E; }
+.bh .work__group { margin-inline: 0; }
+
+/* logos reales de las marcas farmacéuticas en lugar del nombre escrito */
+.feat__name--logo { display: block; line-height: 0; text-shadow: none; }
+.feat__name--logo img { display: block; width: auto; max-width: 100%; height: clamp(46px, 5.2vw, 84px); }
+.feat__name--tall img { height: clamp(84px, 9vw, 140px); }
