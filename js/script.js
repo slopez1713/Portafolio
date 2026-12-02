@@ -164,6 +164,9 @@
     "Proyecto destacado · Branding · Empaque · Ilustración": "Featured project · Branding · Packaging · Illustration",
     "Identidad, latas y leyendas muiscas para una cerveza artesanal inspirada en el sol de los Andes.":
       "Identity, cans and Muisca legends for a craft beer inspired by the Andean sun.",
+    "Proyecto destacado · Branding · Packaging · UX/UI": "Featured project · Branding · Packaging · UX/UI",
+    "Sello discográfico de la música del río Magdalena y el lanzamiento de su primer vinilo: packaging, campaña, evento y app.":
+      "Record label for the music of the Magdalena River and the launch of its first vinyl: packaging, campaign, event and app.",
     "Árbol de competencias": "Competency Tree",
     "¿Dónde está Patricio?": "Where's Patricio?",
     "Saizen · Farmacéutico": "Saizen · Pharmaceutical",
