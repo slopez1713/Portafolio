@@ -161,6 +161,7 @@
     "Identidad, empaque 3D, campaña y spot para un perfume masculino inspirado en la pantera negra.":
       "Identity, 3D packaging, campaign and spot for a men's fragrance inspired by the black panther.",
     "Ver caso completo": "View full case study",
+    "Ver proyecto": "View project",
     "Proyecto destacado · Branding · Empaque · Ilustración": "Featured project · Branding · Packaging · Illustration",
     "Identidad, latas y leyendas muiscas para una cerveza artesanal inspirada en el sol de los Andes.":
       "Identity, cans and Muisca legends for a craft beer inspired by the Andean sun.",
