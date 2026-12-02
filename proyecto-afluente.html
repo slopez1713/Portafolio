@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AFLUENTE — Sello discográfico y lanzamiento · Sergio López</title>
+<meta name="description" content="AFLUENTE: identidad de un sello discográfico de música del río Magdalena y el lanzamiento de su primer vinilo, Patio de Agua. Proyecto de Sergio López.">
+<meta property="og:image" content="Imagenes/Afluente/cover.jpg?v=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&family=Space+Grotesk:wght@400;500;600;700&family=Anton&family=DM+Sans:wght@400;700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+<style>
+  /* Página de caso: AFLUENTE. Misma estructura que SUA y PARDUS, con el coral, índigo y oro del manual. */
+  :root { --gold: #EDB65A; --coral: #EB7B57; --gold-soft: rgba(237, 182, 90, .5); --anton: "Anton", Impact, sans-serif; }
+  body { background: #141B4E; }
+  .cs-nav {
+    position: fixed; inset: 0 0 auto 0; z-index: 20;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 14px var(--gutter);
+    background: rgba(20, 27, 78, .8); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid rgba(237,182,90,.25);
+  }
+  .cs-nav img { height: 36px; width: 36px; object-fit: contain; display: block; filter: invert(1); }
+  .cs-back { font-family: var(--mono); font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--text); opacity: .8; }
+  .cs-back:hover { color: var(--gold); opacity: 1; }
+
+  .cs-hero { position: relative; height: 100svh; min-height: 560px; overflow: hidden; display: grid; align-items: end; background: #141B4E; }
+  .cs-hero video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .cs-video { width: 100%; border-radius: 12px; display: block; background: #000; }
+  .cs-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, #141B4E 0%, #141B4Ecc 22%, #141B4E00 55%); }
+  .cs-hero__txt { position: relative; z-index: 2; padding: 0 var(--gutter) clamp(28px, 6vh, 64px); }
+  .cs-kicker { font-family: var(--mono); font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: var(--gold); }
+  .cs-title { margin: 10px 0 0; font-family: var(--anton); font-weight: 400; font-size: clamp(64px, 12vw, 190px); letter-spacing: .04em; line-height: .95; color: #F4EAD5; text-shadow: .04em .04em 0 #EB7B57; }
+  .cs-sub { margin: 12px 0 0; font-family: "DM Sans", sans-serif; font-weight: 700; font-size: clamp(13px, 1.2vw, 17px); letter-spacing: .32em; text-transform: uppercase; color: #F4EAD5; opacity: .9; }
+
+  .cs-intro { display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(28px, 6vw, 96px); padding: clamp(56px, 10vh, 120px) var(--gutter); }
+  .cs-intro h2 { margin: 0 0 18px; font-family: var(--anton); font-weight: 400; font-size: clamp(34px, 4vw, 60px); line-height: 1; color: var(--coral); letter-spacing: .02em; }
+  .cs-intro p { margin: 0 0 18px; font-size: clamp(17px, 1.35vw, 21px); line-height: 1.65; color: var(--text); opacity: .88; }
+  .cs-meta { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; align-content: start; }
+  .cs-meta li { border-top: 1px solid var(--gold-soft); padding-top: 12px; }
+  .cs-meta b { display: block; font-family: var(--mono); font-size: 11px; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); font-weight: 600; margin-bottom: 6px; }
+  .cs-meta span { font-size: 16px; color: var(--text); opacity: .9; }
+
+  .cs-part { padding: clamp(30px, 6vh, 70px) var(--gutter) clamp(26px, 4vh, 44px); }
+  .cs-part span { font-family: var(--mono); font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: var(--coral); }
+  .cs-part h2 { margin: 8px 0 0; font-family: var(--anton); font-weight: 400; font-size: clamp(40px, 6vw, 92px); line-height: 1; color: #F4EAD5; letter-spacing: .02em; }
+
+  .cs-block { padding: 0 var(--gutter) clamp(48px, 8vh, 96px); }
+  .cs-head { display: flex; align-items: baseline; gap: 18px; margin: 0 0 clamp(16px, 2.4vw, 28px); }
+  .cs-head span { font-family: var(--mono); font-size: 12px; letter-spacing: .2em; color: var(--gold); }
+  .cs-head h3 { margin: 0; font-family: var(--wide); font-weight: 400; font-size: clamp(18px, 2vw, 28px); letter-spacing: .2em; text-transform: uppercase; color: var(--text); }
+  .cs-lead { max-width: 820px; margin: 0 0 clamp(18px, 2.4vw, 30px); font-size: clamp(16px, 1.2vw, 19px); line-height: 1.6; color: var(--muted); }
+  .cs-img { display: block; width: 100%; height: auto; border-radius: 12px; background: #1c2462; }
+  .cs-stack { display: grid; gap: clamp(12px, 1.6vw, 22px); }
+  .cs-band { height: 22px; background: url("Imagenes/Afluente/banda.svg?v=1") repeat-x center / auto 100%; margin: 0 var(--gutter) clamp(40px, 7vh, 80px); border-radius: 3px; }
+  .cs-note { margin-top: 14px; font-size: 13px; color: var(--muted); letter-spacing: .02em; }
+
+  .cs-end { text-align: center; padding: clamp(60px, 12vh, 140px) var(--gutter); border-top: 1px solid var(--line); }
+  .cs-end p { margin: 0 0 26px; font-family: var(--anton); font-size: clamp(30px, 3.4vw, 52px); color: #F4EAD5; letter-spacing: .02em; }
+  .cs-end .btn-line { justify-self: center; margin: 0 8px 12px; }
+  .cs-end .btn-line:hover { border-color: var(--gold); color: var(--gold); }
+
+  [data-in] { opacity: 0; transform: translateY(24px); transition: opacity .8s var(--ease-out), transform .8s var(--ease-out); }
+  [data-in].is-in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) { [data-in] { opacity: 1; transform: none; transition: none; } }
+  @media (max-width: 820px) { .cs-intro { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<nav class="cs-nav" aria-label="Proyecto">
+  <a href="index.html" aria-label="Inicio"><img src="logo/Logo%20(1).png" alt=""></a>
+  <a class="cs-back" href="index.html#proyectos">← Volver a proyectos</a>
+</nav>
+
+<header class="cs-hero">
+  <video src="Imagenes/Afluente/afluente-cantadora.mp4?v=1" poster="Imagenes/Afluente/hero-poster.jpg?v=1" autoplay muted loop playsinline aria-label="Animación de la cantadora: los rayos de su voz salen uno tras otro"></video>
+  <div class="cs-hero__txt">
+    <div class="cs-kicker">Branding · Packaging · Campaña · Evento · UX/UI · Motion</div>
+    <h1 class="cs-title">AFLUENTE</h1>
+    <p class="cs-sub">Todo lo que suena viene del río</p>
+  </div>
+</header>
+
+<section class="cs-intro">
+  <div data-in>
+    <h2>Un sello para la música del río</h2>
+    <p>AFLUENTE es un sello discográfico independiente que graba a los músicos tradicionales del río Magdalena en su lugar de origen y los cruza con productores jóvenes. Cada disco es un afluente: nace en un pueblo distinto y desemboca en la ciudad.</p>
+    <p>El símbolo une la onda del río y el rayo de la corriente eléctrica en un solo trazo, dentro del halo que enmarca a cada artista. El proyecto incluye la identidad del sello y el lanzamiento de su primer vinilo, <em>Patio de Agua</em>, con una fiesta en vivo a orillas del río.</p>
+  </div>
+  <ul class="cs-meta" data-in>
+    <li><b>Rol</b><span>Concepto, naming, dirección de arte, branding, packaging, campaña, motion y diseño UX/UI</span></li>
+    <li><b>Entregables</b><span>Manual de marca · Vinilo (portada, contraportada, funda, labels, obi) · Redes · Afiche · Entradas y pulseras · Señalética · App del evento · Animaciones</span></li>
+    <li><b>Herramientas</b><span>Diseño vectorial · Mockups · Diseño de interfaces · IA generativa</span></li>
+    <li><b>Año</b><span>2026 · Proyecto personal</span></li>
+  </ul>
+</section>
+
+<section class="cs-block">
+  <img class="cs-img" data-in src="Imagenes/Afluente/portada.jpg?v=1" alt="Portada: ilustración de la cantadora y logo de AFLUENTE" loading="lazy">
+</section>
+<div class="cs-band" aria-hidden="true"></div>
+
+<div class="cs-part" data-in><span>Parte 01</span><h2>Identidad del sello</h2></div>
+
+<section class="cs-block">
+  <div class="cs-head" data-in><span>01</span><h3>Concepto y símbolo</h3></div>
+  <p class="cs-lead" data-in>El río es la tradición; la corriente es lo electrónico. El símbolo es una onda que al final se convierte en rayo: la voz de la tradición cargada de electricidad.</p>
+  <div class="cs-stack">
+    <img class="cs-img" data-in src="Imagenes/Afluente/concepto.jpg?v=1" alt="Concepto: el río más la corriente" loading="lazy">
+    <img class="cs-img" data-in src="Imagenes/Afluente/construccion.jpg?v=1" alt="Construcción del símbolo" loading="lazy">
+    <img class="cs-img" data-in src="Imagenes/Afluente/versiones.jpg?v=1" alt="Logotipo y versiones" loading="lazy">
+  </div>
+</section>
+
+<section class="cs-block">
+  <div class="cs-head" data-in><span>02</span><h3>Logo animado</h3></div>
+  <p class="cs-lead" data-in>El halo se traza sobre la retícula de construcción, la onda del río se dibuja y se convierte en rayo, y la descarga enciende el nombre.</p>
+  <video class="cs-video" data-in src="Imagenes/Afluente/afluente-logo.mp4?v=1" poster="Imagenes/Afluente/logo-poster.jpg?v=1" controls muted playsinline preload="metadata"></video>
+</section>
+
+<section class="cs-block">
+  <div class="cs-head" data-in><span>03</span><h3>Color, tipografía y elementos</h3></div>
+  <p class="cs-lead" data-in>La paleta sale de la ilustración: el cielo del atardecer, el trazo índigo del grabado, el oro del halo y el amarillo de los rayos. Letra condensada con temblor de trazo, como los carteles pintados de los pueblos.</p>
+  <div class="cs-stack">
+    <img class="cs-img" data-in src="Imagenes/Afluente/paleta.jpg?v=1" alt="Paleta de color" loading="lazy">
+    <img class="cs-img" data-in src="Imagenes/Afluente/tipografia.jpg?v=1" alt="Tipografía" loading="lazy">
+    <img class="cs-img" data-in src="Imagenes/Afluente/elementos.jpg?v=1" alt="Elementos gráficos: halo, rayos, río, grano y greca" loading="lazy">
+  </div>
+</section>
+
+<section class="cs-block">
+  <div class="cs-head" data-in><span>04</span><h3>Estilo de ilustración</h3></div>
+  <p class="cs-lead" data-in>Cada lanzamiento lleva un retrato del artista en estilo de grabado: de perfil, con el halo detrás, el río al fondo y la música dibujada como rayos.</p>
+  <img class="cs-img" data-in src="Imagenes/Afluente/ilustracion.jpg?v=1" alt="Reglas de ilustración" loading="lazy">
+</section>
+<div class="cs-band" aria-hidden="true"></div>
+
+<div class="cs-part" data-in><span>Parte 02</span><h2>Lanzamiento · Patio de Agua</h2></div>
+
+<section class="cs-block">
+  <img class="cs-img" data-in src="Imagenes/Afluente/lanzamiento.jpg?v=1" alt="Patio de Agua, lanzamiento del primer vinilo" loading="lazy">
+</section>
+
+<section class="cs-block">
+  <div class="cs-head" data-in><span>05</span><h3>El vinilo</h3></div>
+  <p class="cs-lead" data-in>En la portada canta la cantadora; en la contraportada y la funda interior aparece el río al que le canta. Labels coral y oro para cada lado y una banda de edición limitada de 300 copias.</p>
+  <div class="cs-stack">
+    <img class="cs-img" data-in src="Imagenes/Afluente/vinilo.jpg?v=1" alt="Portada y contraportada del vinilo" loading="lazy">
+    <img class="cs-img" data-in src="Imagenes/Afluente/vinilo-abierto.jpg?v=1" alt="Funda interior, disco, labels y obi" loading="lazy">
+  </div>
+</section>
+
+<section class="cs-block">
+  <div class="cs-head" data-in><span>06</span><h3>Campaña</h3></div>
+  <p class="cs-lead" data-in>Anuncio, cuenta regresiva y tracklist en redes, y un afiche pegado en serie en las calles.</p>
+  <div class="cs-stack">
+    <img class="cs-img" data-in src="Imagenes/Afluente/redes.jpg?v=1" alt="Campaña en redes sociales" loading="lazy">
+    <img class="cs-img" data-in src="Imagenes/Afluente/afiche.jpg?v=1" alt="Afiche de la fiesta de lanzamiento" loading="lazy">
+  </div>
+</section>
+
+<section class="cs-block">
+  <div class="cs-head" data-in><span>07</span><h3>La fiesta de lanzamiento</h3></div>
+  <p class="cs-lead" data-in>Una noche en la Albarrada de Mompox, del atardecer al amanecer. Entradas, pulseras de tela con un color por tipo de acceso y señalética para moverse entre el Patio, la Orilla y el mercado de vinilos.</p>
+  <div class="cs-stack">
+    <img class="cs-img" data-in src="Imagenes/Afluente/entradas.jpg?v=1" alt="Entradas y pulseras" loading="lazy">
+    <img class="cs-img" data-in src="Imagenes/Afluente/senaletica.jpg?v=1" alt="Señalética del evento" loading="lazy">
+  </div>
+</section>
+
+<section class="cs-block">
+  <div class="cs-head" data-in><span>08</span><h3>App del evento</h3></div>
+  <p class="cs-lead" data-in>Acompaña la noche de principio a fin: cuenta regresiva, quién toca ahora, perfil de cada artista, entrada con QR y un mapa ilustrado de la albarrada.</p>
+  <div class="cs-stack">
+    <img class="cs-img" data-in src="Imagenes/Afluente/app-flujo.jpg?v=1" alt="Pantallas de la app: bienvenida, inicio, artista, entrada y mapa" loading="lazy">
+    <img class="cs-img" data-in src="Imagenes/Afluente/app-componentes.jpg?v=1" alt="Pantalla en vivo y componentes de la app" loading="lazy">
+  </div>
+  <p class="cs-note" data-in>Proyecto de autor: AFLUENTE, sus artistas y el evento son ficticios. Las ilustraciones se generaron con IA bajo mi dirección de arte; la animación de los rayos, el halo y el río la hice sobre la ilustración.</p>
+</section>
+
+<section class="cs-block">
+  <img class="cs-img" data-in src="Imagenes/Afluente/cierre.jpg?v=1" alt="Cierre: AFLUENTE, todo lo que suena viene del río" loading="lazy">
+</section>
+
+<section class="cs-end">
+  <p>¿Te gustó el proyecto? Hablemos.</p>
+  <a class="btn-line" href="index.html#contacto">Contacto</a>
+  <a class="btn-line" href="index.html#proyectos">Ver más proyectos</a>
+</section>
+
+<footer class="footer">
+  <span class="footer__logo" aria-hidden="true"></span>
+  <p>© 2026 Sergio López · Diseñador gráfico</p>
+</footer>
+
+<script>
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll("[data-in]").forEach(el => io.observe(el));
+</script>
+</body>
+</html>
