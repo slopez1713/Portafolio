@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&family=Space+Grotesk:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/styles.css?v=2">
 <style>
   /* Página de caso institucional: misma estructura que las farmacéuticas, con morado, azul y dorado del programa. */
   :root { --brand-1: #1C1A45; --brand-2: #6E2A6C; --brand-acc: #D9A548; --brand-soft: rgba(217,165,72,.4); --gold: var(--brand-acc); --gold-soft: var(--brand-soft); --serif: "Space Grotesk", system-ui, sans-serif; }
@@ -148,6 +148,10 @@
     .ch { grid-template-columns: 1fr; min-height: 0; padding-top: 96px; }
     .ch__stage { max-width: 600px; width: 100%; justify-self: center; margin-top: 8px; }
     .ch__word { font-size: 13vw; bottom: 0; }
+    /* Sin animaciones en el celular: el abanico ya aparece abierto */
+    .ch__stage { --open: 1 !important; --spread: 1 !important; }
+    .ch__word { transform: translate(-50%, 0) !important; }
+    .ch *, .ch__stage, .ch__card, .ch__fan { animation: none !important; transition: none !important; }
     .ch__glow { width: 120vw; right: -40vw; top: 35%; }
     .ch__hex { -webkit-mask-image: radial-gradient(90% 60% at 60% 70%, #000 0%, #0000 75%); mask-image: radial-gradient(90% 60% at 60% 70%, #000 0%, #0000 75%); }
   }
