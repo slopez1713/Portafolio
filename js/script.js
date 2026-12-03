@@ -209,6 +209,30 @@
     "Mi lectura visual de una canción sobre la distancia: concepto, dirección de arte y diseño de motion.":
       "My visual reading of a song about distance: concept, art direction and motion design.",
     "Recreación animada del proceso de edición de ESTRANGED": "Animated recreation of the ESTRANGED editing process",
+    // Cuadrícula de proyectos y filtros
+    "Filtrar proyectos": "Filter projects", "Proyecto destacado": "Featured project",
+    "Todos": "All", "Personales": "Personal", "IA y motion": "AI & motion",
+    "Branding · 3D · Motion": "Branding · 3D · Motion",
+    "Perfume masculino inspirado en la pantera negra.": "Men's fragrance inspired by the black panther.",
+    "Branding · Empaque · Ilustración": "Branding · Packaging · Illustration",
+    "Cerveza artesanal inspirada en el sol de los Andes.": "Craft beer inspired by the Andean sun.",
+    "Dirección de arte · Motion · IA": "Art direction · Motion · AI",
+    "Mi lectura visual de una canción sobre la distancia.": "My visual reading of a song about distance.",
+    "Motion · IA": "Motion · AI",
+    "MOTION CON IA": "MOTION WITH AI",
+    "Integro inteligencia artificial en mi flujo creativo para explorar nuevas posibilidades, optimizar tareas y potenciar el resultado audiovisual, sin perder el control creativo.":
+      "I integrate artificial intelligence into my creative workflow to explore new possibilities, streamline tasks and enhance the audiovisual result, without losing creative control.",
+    "Proceso · Premiere · After Effects": "Process · Premiere · After Effects",
+    "DETRÁS DE CÁMARAS": "BEHIND THE SCENES",
+    "Cada detalle tiene un proceso: edición, composición y animación en Premiere Pro y After Effects, con herramientas de IA que complementan mi flujo de trabajo.":
+      "Every detail has a process: editing, compositing and animation in Premiere Pro and After Effects, with AI tools that complement my workflow.",
+    "Fragmento de mi video sobre la IA como herramienta": "Clip from my video about AI as a tool",
+    "Proceso de edición en Premiere y animación en After Effects": "Editing process in Premiere and animation in After Effects",
+    "Farmacéutico · Campaña · 3D": "Pharmaceutical · Campaign · 3D",
+    "Campaña \"Descansa mejor, despierta renovado\".": "\"Rest better, wake up renewed\" campaign.",
+    "Campaña \"Despídete de los piojos\".": "\"Say goodbye to lice\" campaign.",
+    "Campaña \"Alivio suave, confianza real\".": "\"Gentle relief, real confidence\" campaign.",
+    "Behance · UX/UI": "Behance · UX/UI", "Behance · Arte 3D": "Behance · 3D art", "Behance · Saizen": "Behance · Saizen", "Behance · Manual de marca": "Behance · Brand guidelines",
     // Galería
     "Cerrar galería": "Close gallery",
     "Pieza anterior": "Previous piece",

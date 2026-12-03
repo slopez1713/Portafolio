@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&family=Space+Grotesk:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500&family=Bitter:wght@800&family=Anton&display=swap">
 <link rel="stylesheet" href="css/styles.css">
-<link rel="stylesheet" href="css/galeria.css?v=5">
+<link rel="stylesheet" href="css/galeria.css?v=6">
 </head>
 <body>
 <script>document.documentElement.classList.add("js")</script>
@@ -236,71 +236,8 @@
     </div>
   </div>
 
-  <p class="work__group" data-reveal>IA generativa y automatización</p>
-
-  <!-- Intro IA: mi video, sin botón -->
-  <div class="feat feat--intro" data-reveal>
-    <span class="feat__media">
-      <video src="Imagenes/MotionIA/tarjeta.mp4" poster="Imagenes/MotionIA/cover.jpg" autoplay muted loop playsinline disablepictureinpicture aria-label="Fragmento de mi video sobre la IA como herramienta"></video>
-    </span>
-    <span class="feat__txt">
-      <span class="feat__tag">Motion · IA</span>
-      <span class="feat__name">MOTION CON IA</span>
-      <span class="feat__desc">Integro inteligencia artificial en mi flujo creativo para explorar nuevas posibilidades, optimizar tareas y potenciar el resultado audiovisual, sin perder el control creativo.</span>
-    </span>
-  </div>
-
-  <!-- Proceso de creación de mi video (Premiere y After Effects), en loop y sin pausa -->
-  <div class="feat feat--proceso" data-reveal>
-    <span class="feat__media">
-      <video src="Imagenes/MotionIA/monitor.mp4" poster="Imagenes/MotionIA/monitor.jpg" autoplay muted loop playsinline disablepictureinpicture aria-label="Proceso de edición en Premiere y animación en After Effects"></video>
-    </span>
-    <span class="feat__txt">
-      <span class="feat__tag">Proceso · Premiere · After Effects</span>
-      <span class="feat__name">DETRÁS DE CÁMARAS</span>
-      <span class="feat__desc">Cada detalle tiene un proceso: edición, composición y animación en Premiere Pro y After Effects, con herramientas de IA que complementan mi flujo de trabajo.</span>
-    </span>
-  </div>
-
-  <a class="feat feat--estranged" href="proyecto-estranged.html" data-reveal>
-    <span class="feat__media">
-      <video src="Imagenes/Estranged/tarjeta.mp4" poster="Imagenes/Estranged/tarjeta.jpg" autoplay muted loop playsinline preload="none" aria-label="Recreación animada del proceso de edición de ESTRANGED"></video>
-    </span>
-    <span class="feat__txt">
-      <span class="feat__tag">Dirección de arte · Diseño de motion · IA</span>
-      <span class="feat__name">ESTRANGED</span>
-      <span class="feat__desc">Mi lectura visual de una canción sobre la distancia: concepto, dirección de arte y diseño de motion.</span>
-      <span class="feat__cta">Ver proyecto</span>
-    </span>
-  </a>
-
-  <p class="work__group" data-reveal>Proyectos personales</p>
-
-  <!-- Proyecto destacado: abre la página del caso completo -->
-  <a class="feat" href="proyecto-pardus.html" data-reveal>
-    <span class="feat__media">
-      <img src="Imagenes/Pardus/cover.jpg" alt="Frasco y estuche de PARDUS frente a la mirada de una pantera" loading="lazy">
-    </span>
-    <span class="feat__txt">
-      <span class="feat__tag">Proyecto destacado · Branding · 3D · Motion</span>
-      <span class="feat__name">PARDUS</span>
-      <span class="feat__desc">Identidad, empaque 3D, campaña y spot para un perfume masculino inspirado en la pantera negra.</span>
-      <span class="feat__cta">Ver proyecto</span>
-    </span>
-  </a>
-
-  <a class="feat feat--sua" href="proyecto-sua.html" data-reveal>
-    <span class="feat__media">
-      <img src="Imagenes/Sua/cover.jpg?v=5" alt="Latas de SUA: BARRO, ORO y CÓNDOR" loading="lazy">
-    </span>
-    <span class="feat__txt">
-      <span class="feat__tag">Proyecto destacado · Branding · Empaque · Ilustración</span>
-      <span class="feat__name">SUA</span>
-      <span class="feat__desc">Identidad, latas y leyendas muiscas para una cerveza artesanal inspirada en el sol de los Andes.</span>
-      <span class="feat__cta">Ver proyecto</span>
-    </span>
-  </a>
-
+  <!-- Proyecto destacado: un solo banner grande -->
+  <p class="work__group" data-reveal>Proyecto destacado</p>
   <a class="feat feat--afluente" href="proyecto-afluente.html" data-reveal>
     <span class="feat__media">
       <img src="Imagenes/Afluente/cover.jpg?v=1" alt="Cantadora ilustrada y logo de AFLUENTE" loading="lazy">
@@ -313,55 +250,68 @@
     </span>
   </a>
 
-  <p class="work__group" data-reveal>Farmacéutico</p>
+  <!-- Resto de proyectos: pestañas de filtro + cuadrícula de tarjetas.
+       Para añadir uno, copia un <li> y pon su categoría en data-cat (personal, ia, farma, behance). -->
+  <div class="pj" data-reveal>
+    <div class="pj__tabs" role="tablist" aria-label="Filtrar proyectos">
+      <button class="pj__tab is-on" type="button" data-f="todos" aria-pressed="true">Todos</button>
+      <button class="pj__tab" type="button" data-f="personal" aria-pressed="false">Personales</button>
+      <button class="pj__tab" type="button" data-f="ia" aria-pressed="false">IA y motion</button>
+      <button class="pj__tab" type="button" data-f="farma" aria-pressed="false">Farmacéutico</button>
+      <button class="pj__tab" type="button" data-f="behance" aria-pressed="false">Behance</button>
+    </div>
 
-  <!-- Marcas farmacéuticas: mismo formato que PARDUS; cada una abre su página de proyecto -->
-  <a class="feat feat--nox" href="proyecto-noxpirin.html" data-reveal>
-    <span class="feat__media">
-      <img src="Imagenes/_galeria/noxpirin-4.jpg" alt="Empaques de Noxpirin Noche en escena verde" loading="lazy">
-    </span>
-    <span class="feat__txt">
-      <span class="feat__tag">Farmacéutico · Campaña · Render 3D</span>
-      <span class="feat__name feat__name--logo"><img src="Imagenes/logos-marcas/noxpirin.png" alt="Noxpirin" width="640" height="154"></span>
-      <span class="feat__desc">Campaña "Descansa mejor, despierta renovado": key visual, banners, piezas de exterior y renders 3D del empaque.</span>
-      <span class="feat__cta">Ver proyecto</span>
-    </span>
-  </a>
-
-  <a class="feat feat--gama" href="proyecto-gamaderm.html" data-reveal>
-    <span class="feat__media">
-      <img src="Imagenes/_galeria/gamaderm-8.jpg" alt="Champú Gamaderm con su personaje sobre podios morados" loading="lazy">
-    </span>
-    <span class="feat__txt">
-      <span class="feat__tag">Farmacéutico · Campaña · Personaje</span>
-      <span class="feat__name feat__name--logo"><img src="Imagenes/logos-marcas/gamaderm.png" alt="Gamaderm" width="640" height="172"></span>
-      <span class="feat__desc">Campaña "Despídete de los piojos": personaje ilustrado, key visual, piezas de exterior y renders 3D del producto.</span>
-      <span class="feat__cta">Ver proyecto</span>
-    </span>
-  </a>
-
-  <a class="feat feat--adorem" href="proyecto-adorem.html" data-reveal>
-    <span class="feat__media">
-      <img src="Imagenes/_galeria/adorem-4.jpg" alt="Cajas de Adorem Baby sobre fondo verde suave" loading="lazy">
-    </span>
-    <span class="feat__txt">
-      <span class="feat__tag">Farmacéutico · Campaña · Render 3D</span>
-      <span class="feat__name feat__name--logo feat__name--tall"><img src="Imagenes/logos-marcas/adorem.png" alt="Adorem Baby" width="640" height="265"></span>
-      <span class="feat__desc">Campaña "Alivio suave, confianza real" para la línea infantil: key visual, banners, exterior y renders 3D.</span>
-      <span class="feat__cta">Ver proyecto</span>
-    </span>
-  </a>
-
-  <!-- Proyectos de Behance: las portadas se cargan desde Behance; cada tarjeta abre el proyecto -->
-  <div class="bh">
-    <p class="work__group" data-reveal>Behance</p>
-    <ul class="bh__grid">
-      <li data-reveal><a class="bh__card" href="https://www.behance.net/gallery/234054349/Diseno-UXUI-Arbol-de-competencias" target="_blank" rel="noopener"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/5ee004234054349.Y3JvcCw5MjAsNzIwLDE4MCww.gif" alt="" loading="lazy"><span class="bh__tag">UX/UI</span><span class="bh__name">Árbol de competencias</span></a></li>
-      <li data-reveal><a class="bh__card" href="https://www.behance.net/gallery/226646361/Donde-esta-patricio" target="_blank" rel="noopener"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/706143226646361.Y3JvcCw0MTQyLDMyNDAsODEwLDA.png" alt="" loading="lazy"><span class="bh__tag">Arte 3D</span><span class="bh__name">¿Dónde está Patricio?</span></a></li>
-      <li data-reveal><a class="bh__card" href="https://www.behance.net/gallery/204696861/Dficit-de-Hormona-de-crecimiento" target="_blank" rel="noopener"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/6a86d6204696861.Y3JvcCwxMzgwLDEwODAsMjcwLDA.jpg" alt="" loading="lazy"><span class="bh__tag">Saizen · Farmacéutico</span><span class="bh__name">Déficit de hormona de crecimiento</span></a></li>
-      <li data-reveal><a class="bh__card" href="https://www.behance.net/gallery/120141379/NEO" target="_blank" rel="noopener"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/3da1db120141379.Y3JvcCwzMjYwLDI1NTAsMTYsMA.jpg" alt="" loading="lazy"><span class="bh__tag">Manual de marca</span><span class="bh__name">NEO</span></a></li>
+    <ul class="pj__grid">
+      <li data-cat="personal"><a class="pj__card pj--pardus" href="proyecto-pardus.html">
+        <span class="pj__media"><img src="Imagenes/Pardus/cover.jpg" alt="Frasco y estuche de PARDUS frente a la mirada de una pantera" loading="lazy"></span>
+        <span class="pj__body"><span class="pj__tag">Branding · 3D · Motion</span><span class="pj__name">PARDUS</span><span class="pj__desc">Perfume masculino inspirado en la pantera negra.</span></span>
+      </a></li>
+      <li data-cat="personal"><a class="pj__card pj--sua" href="proyecto-sua.html">
+        <span class="pj__media"><img src="Imagenes/Sua/cover.jpg?v=5" alt="Latas de SUA: BARRO, ORO y CÓNDOR" loading="lazy"></span>
+        <span class="pj__body"><span class="pj__tag">Branding · Empaque · Ilustración</span><span class="pj__name">SUA</span><span class="pj__desc">Cerveza artesanal inspirada en el sol de los Andes.</span></span>
+      </a></li>
+      <li data-cat="ia"><div class="pj__card pj--ia pj--static">
+        <span class="pj__media"><video src="Imagenes/MotionIA/tarjeta.mp4" poster="Imagenes/MotionIA/cover.jpg" autoplay muted loop playsinline disablepictureinpicture aria-label="Fragmento de mi video sobre la IA como herramienta"></video></span>
+        <span class="pj__body"><span class="pj__tag">Motion · IA</span><span class="pj__name">MOTION CON IA</span><span class="pj__desc">Integro inteligencia artificial en mi flujo creativo para explorar nuevas posibilidades, optimizar tareas y potenciar el resultado audiovisual, sin perder el control creativo.</span></span>
+      </div></li>
+      <li data-cat="ia"><a class="pj__card pj--ia" href="proyecto-estranged.html">
+        <span class="pj__media"><video src="Imagenes/Estranged/tarjeta.mp4" poster="Imagenes/Estranged/tarjeta.jpg" autoplay muted loop playsinline disablepictureinpicture preload="none" aria-label="Recreación animada del proceso de edición de ESTRANGED"></video></span>
+        <span class="pj__body"><span class="pj__tag">Dirección de arte · Motion · IA</span><span class="pj__name">ESTRANGED</span><span class="pj__desc">Mi lectura visual de una canción sobre la distancia.</span></span>
+      </a></li>
+      <li data-cat="ia"><div class="pj__card pj--ia pj--static">
+        <span class="pj__media"><video src="Imagenes/MotionIA/monitor.mp4" poster="Imagenes/MotionIA/monitor.jpg" autoplay muted loop playsinline disablepictureinpicture aria-label="Proceso de edición en Premiere y animación en After Effects"></video></span>
+        <span class="pj__body"><span class="pj__tag">Proceso · Premiere · After Effects</span><span class="pj__name">DETRÁS DE CÁMARAS</span><span class="pj__desc">Cada detalle tiene un proceso: edición, composición y animación en Premiere Pro y After Effects, con herramientas de IA que complementan mi flujo de trabajo.</span></span>
+      </div></li>
+      <li data-cat="farma"><a class="pj__card pj--nox" href="proyecto-noxpirin.html">
+        <span class="pj__media"><img src="Imagenes/_galeria/noxpirin-4.jpg" alt="Empaques de Noxpirin Noche en escena verde" loading="lazy"></span>
+        <span class="pj__body"><span class="pj__tag">Farmacéutico · Campaña · 3D</span><span class="pj__name pj__logo"><img src="Imagenes/logos-marcas/noxpirin.png" alt="Noxpirin"></span><span class="pj__desc">Campaña "Descansa mejor, despierta renovado".</span></span>
+      </a></li>
+      <li data-cat="farma"><a class="pj__card pj--gama" href="proyecto-gamaderm.html">
+        <span class="pj__media"><img src="Imagenes/_galeria/gamaderm-8.jpg" alt="Champú Gamaderm con su personaje sobre podios morados" loading="lazy"></span>
+        <span class="pj__body"><span class="pj__tag">Farmacéutico · Campaña · Personaje</span><span class="pj__name pj__logo"><img src="Imagenes/logos-marcas/gamaderm.png" alt="Gamaderm"></span><span class="pj__desc">Campaña "Despídete de los piojos".</span></span>
+      </a></li>
+      <li data-cat="farma"><a class="pj__card pj--adorem" href="proyecto-adorem.html">
+        <span class="pj__media"><img src="Imagenes/_galeria/adorem-4.jpg" alt="Cajas de Adorem Baby sobre fondo verde suave" loading="lazy"></span>
+        <span class="pj__body"><span class="pj__tag">Farmacéutico · Campaña · 3D</span><span class="pj__name pj__logo pj__logo--tall"><img src="Imagenes/logos-marcas/adorem.png" alt="Adorem Baby"></span><span class="pj__desc">Campaña "Alivio suave, confianza real".</span></span>
+      </a></li>
+      <li data-cat="behance"><a class="pj__card pj--bh" href="https://www.behance.net/gallery/234054349/Diseno-UXUI-Arbol-de-competencias" target="_blank" rel="noopener">
+        <span class="pj__media"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/5ee004234054349.Y3JvcCw5MjAsNzIwLDE4MCww.gif" alt="" loading="lazy"></span>
+        <span class="pj__body"><span class="pj__tag">Behance · UX/UI</span><span class="pj__name">Árbol de competencias</span></span>
+      </a></li>
+      <li data-cat="behance"><a class="pj__card pj--bh" href="https://www.behance.net/gallery/226646361/Donde-esta-patricio" target="_blank" rel="noopener">
+        <span class="pj__media"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/706143226646361.Y3JvcCw0MTQyLDMyNDAsODEwLDA.png" alt="" loading="lazy"></span>
+        <span class="pj__body"><span class="pj__tag">Behance · Arte 3D</span><span class="pj__name">¿Dónde está Patricio?</span></span>
+      </a></li>
+      <li data-cat="behance"><a class="pj__card pj--bh" href="https://www.behance.net/gallery/204696861/Dficit-de-Hormona-de-crecimiento" target="_blank" rel="noopener">
+        <span class="pj__media"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/6a86d6204696861.Y3JvcCwxMzgwLDEwODAsMjcwLDA.jpg" alt="" loading="lazy"></span>
+        <span class="pj__body"><span class="pj__tag">Behance · Saizen</span><span class="pj__name">Déficit de hormona de crecimiento</span></span>
+      </a></li>
+      <li data-cat="behance"><a class="pj__card pj--bh" href="https://www.behance.net/gallery/120141379/NEO" target="_blank" rel="noopener">
+        <span class="pj__media"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/3da1db120141379.Y3JvcCwzMjYwLDI1NTAsMTYsMA.jpg" alt="" loading="lazy"></span>
+        <span class="pj__body"><span class="pj__tag">Behance · Manual de marca</span><span class="pj__name">NEO</span></span>
+      </a></li>
     </ul>
-    <a class="btn-line bh__more" href="https://www.behance.net/alejandrol723a" target="_blank" rel="noopener">Ver perfil completo en Behance</a>
+    <a class="btn-line pj__more" href="https://www.behance.net/alejandrol723a" target="_blank" rel="noopener">Ver perfil completo en Behance</a>
   </div>
 </section>
 
@@ -458,7 +408,7 @@
 </dialog>
 
 
-<script src="js/script.js?v=5"></script>
-<script src="js/galeria.js?v=3"></script>
+<script src="js/script.js?v=6"></script>
+<script src="js/galeria.js?v=4"></script>
 </body>
 </html>

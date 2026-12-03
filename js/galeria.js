@@ -14,3 +14,25 @@
   addEventListener("load", speed);
   speed();
 })();
+
+// Proyectos: pestañas que filtran la cuadrícula por categoría (data-cat)
+(() => {
+  const box = document.querySelector(".pj");
+  if (!box) return;
+  const tabs = [...box.querySelectorAll(".pj__tab")];
+  const items = [...box.querySelectorAll(".pj__grid li")];
+  const more = box.querySelector(".pj__more");
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const show = f => {
+    tabs.forEach(t => { const on = t.dataset.f === f; t.classList.toggle("is-on", on); t.setAttribute("aria-pressed", String(on)); });
+    items.forEach(li => {
+      const v = li.querySelector("video");
+      const on = f === "todos" || li.dataset.cat === f;
+      li.hidden = !on;
+      if (v) { if (on && !calm) v.play().catch(() => {}); else v.pause(); }
+    });
+    if (more) more.hidden = !(f === "todos" || f === "behance");
+  };
+  tabs.forEach(t => t.addEventListener("click", () => show(t.dataset.f)));
+  show("todos");
+})();
