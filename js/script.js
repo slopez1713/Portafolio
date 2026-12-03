@@ -219,7 +219,7 @@
     "Dirección de arte · Motion · IA": "Art direction · Motion · AI",
     "Mi lectura visual de una canción sobre la distancia.": "My visual reading of a song about distance.",
     "Motion · IA": "Motion · AI",
-    "MOTION CON IA": "MOTION WITH AI",
+    "MOTION CON IA": "MOTION WITH AI", "HERRAMIENTA": "THE TOOL",
     "Integro inteligencia artificial en mi flujo creativo para explorar nuevas posibilidades, optimizar tareas y potenciar el resultado audiovisual, sin perder el control creativo.":
       "I integrate artificial intelligence into my creative workflow to explore new possibilities, streamline tasks and enhance the audiovisual result, without losing creative control.",
     "Proceso · Premiere · After Effects": "Process · Premiere · After Effects",
