@@ -94,3 +94,17 @@ button.feat:focus-visible { outline: 2px solid var(--cyan); outline-offset: 4px;
 .feat--estranged .feat__cta { border-color: rgba(59, 230, 238, 0.65); }
 .feat--estranged:hover { border-color: rgba(59, 230, 238, 0.55); }
 .feat--estranged:hover .feat__cta { background: #3BE6EE; color: #07090A; }
+
+/* Sección IA: intro (mi video) y detrás de cámaras, sin botón ni pausa */
+.feat--intro, .feat--proceso { cursor: default; }
+.feat--intro { background: linear-gradient(120deg, #0B1C20, #07090A); border-color: rgba(59, 230, 238, 0.28); }
+.feat--proceso { background: linear-gradient(240deg, #0B1C20, #07090A); border-color: rgba(59, 230, 238, 0.2); }
+.feat--proceso .feat__media { order: 2; }
+.feat--intro:hover, .feat--proceso:hover { box-shadow: none; }
+.feat--intro:hover { border-color: rgba(59, 230, 238, 0.28); }
+.feat--proceso:hover { border-color: rgba(59, 230, 238, 0.2); }
+.feat--intro:hover .feat__media video, .feat--proceso:hover .feat__media video { transform: none; }
+.feat--intro .feat__media video, .feat--proceso .feat__media video { pointer-events: none; }
+.feat--intro .feat__tag, .feat--proceso .feat__tag { color: #3BE6EE; }
+.feat--intro .feat__name, .feat--proceso .feat__name { font-family: var(--wide); font-size: clamp(26px, 2.9vw, 46px); letter-spacing: 0.06em; line-height: 1.1; color: #FFFFFF; }
+@media (max-width: 820px) { .feat--proceso .feat__media { order: 0; } }
