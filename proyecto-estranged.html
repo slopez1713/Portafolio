@@ -69,7 +69,7 @@
 
   /* Portada: la interfaz se ve completa y el título va debajo, sin taparla */
   .cs-hero { height: auto; min-height: 0; display: block; padding-top: 65px; }
-  .cs-hero video { position: relative; inset: auto; display: block; height: auto; max-height: 72svh; aspect-ratio: 16 / 9; object-fit: contain; background: #000; }
+  .cs-hero video { position: relative; inset: auto; display: block; width: 100%; height: auto; max-height: none; aspect-ratio: 16 / 9; object-fit: cover; background: transparent; }
   .cs-hero::after { display: none; }
   .cs-hero__txt { padding-top: 26px; padding-bottom: 0; }
 
@@ -108,7 +108,7 @@
 </nav>
 
 <header class="cs-hero">
-  <video src="Imagenes/Estranged/monitor.mp4" poster="Imagenes/Estranged/monitor.jpg" autoplay muted loop playsinline aria-label="Recreación animada del proceso: línea de tiempo, composición y cursores de cada tarea"></video>
+  <video src="Imagenes/Estranged/monitor.mp4?v=2" poster="Imagenes/Estranged/monitor.jpg?v=2" autoplay muted loop playsinline aria-label="Recreación animada del proceso: línea de tiempo, composición y cursores de cada tarea"></video>
   <div class="cs-hero__txt">
     <div class="cs-kicker">Dirección de arte · Diseño de motion</div>
     <h1 class="cs-title">ESTRANGED</h1>

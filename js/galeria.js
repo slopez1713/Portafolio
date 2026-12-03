@@ -49,3 +49,26 @@
   dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
   dlg.addEventListener("close", () => vids.forEach(v => v.pause()));
 })();
+
+// Miniaturas: se animan al pasar el mouse; en celular, la que queda en el centro de la pantalla
+(() => {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const cards = [...document.querySelectorAll(".pj__card")].filter(c => c.querySelector(".pj__hover, .pj__media img"));
+  const on = c => {
+    c.classList.add("is-live");
+    const v = c.querySelector(".pj__hover");
+    if (v) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}); }
+  };
+  const off = c => {
+    c.classList.remove("is-live");
+    const v = c.querySelector(".pj__hover");
+    if (v) v.pause();
+  };
+  if (matchMedia("(hover: hover)").matches) {
+    cards.forEach(c => { c.addEventListener("mouseenter", () => on(c)); c.addEventListener("mouseleave", () => off(c)); });
+  } else {
+    const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? on(e.target) : off(e.target)),
+      { rootMargin: "-35% 0px -35% 0px" });
+    cards.forEach(c => io.observe(c));
+  }
+})();
