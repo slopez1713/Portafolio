@@ -210,6 +210,9 @@
       "My visual reading of a song about distance: concept, art direction and motion design.",
     "Recreación animada del proceso de edición de ESTRANGED": "Animated recreation of the ESTRANGED editing process",
     // Cuadrícula de proyectos y filtros
+    "Institucional": "Institutional", "Institucional · Editorial · Impresos": "Institutional · Editorial · Print",
+    "Formación en Calidad": "Quality Training",
+    "Flyer y pendón para MinComercio, iNNpulsa y ONUDI.": "Flyer and roll-up banner for MinComercio, iNNpulsa and UNIDO.",
     "Filtrar proyectos": "Filter projects", "Motion · IA · Proceso": "Motion · AI · Process", "Ver detrás de cámaras": "See behind the scenes", "Cerrar": "Close", "Proyecto destacado": "Featured project",
     "Todos": "All", "Personales": "Personal", "IA y motion": "AI & motion",
     "Branding · 3D · Motion": "Branding · 3D · Motion",

@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&family=Space+Grotesk:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500&family=Bitter:wght@800&family=Anton&display=swap">
 <link rel="stylesheet" href="css/styles.css">
-<link rel="stylesheet" href="css/galeria.css?v=8">
+<link rel="stylesheet" href="css/galeria.css?v=9">
 </head>
 <body>
 <script>document.documentElement.classList.add("js")</script>
@@ -252,7 +252,7 @@
 
   <!-- Resto de proyectos: pestañas de filtro + cuadrícula de tarjetas.
        Para añadir uno, copia un <li> y pon su categoría en data-cat (personal, ia, farma, behance). -->
-  <div class="pj" data-reveal>
+  <div class="pj" id="lista" data-reveal>
     <div class="pj__tabs" role="tablist" aria-label="Filtrar proyectos">
       <button class="pj__tab is-on" type="button" data-f="todos" aria-pressed="true">Todos</button>
       <button class="pj__tab" type="button" data-f="personal" aria-pressed="false">Personales</button>
@@ -279,15 +279,15 @@
         <span class="pj__body"><span class="pj__tag">Dirección de arte · Motion · IA</span><span class="pj__name">ESTRANGED</span><span class="pj__desc">Mi lectura visual de una canción sobre la distancia.</span></span>
       </a></li>
       <li data-cat="farma"><a class="pj__card pj--nox" href="proyecto-noxpirin.html">
-        <span class="pj__media"><img src="Imagenes/_galeria/noxpirin-4.jpg" alt="Empaques de Noxpirin Noche en escena verde" loading="lazy"></span>
+        <span class="pj__media"><img src="Imagenes/_galeria/noxpirin-4.jpg" alt="Empaques de Noxpirin Noche en escena verde" loading="lazy"><video class="pj__hover" data-src="Imagenes/Noxpirin/web/hover.mp4" muted loop playsinline disablepictureinpicture preload="none" aria-hidden="true"></video></span>
         <span class="pj__body"><span class="pj__tag">Farmacéutico · Campaña · 3D</span><span class="pj__name pj__logo"><img src="Imagenes/logos-marcas/noxpirin.png" alt="Noxpirin"></span><span class="pj__desc">Campaña "Descansa mejor, despierta renovado".</span></span>
       </a></li>
       <li data-cat="farma"><a class="pj__card pj--gama" href="proyecto-gamaderm.html">
-        <span class="pj__media"><img src="Imagenes/_galeria/gamaderm-8.jpg" alt="Champú Gamaderm con su personaje sobre podios morados" loading="lazy"></span>
+        <span class="pj__media"><img src="Imagenes/_galeria/gamaderm-8.jpg" alt="Champú Gamaderm con su personaje sobre podios morados" loading="lazy"><video class="pj__hover" data-src="Imagenes/Gamaderm/web/hover.mp4" muted loop playsinline disablepictureinpicture preload="none" aria-hidden="true"></video></span>
         <span class="pj__body"><span class="pj__tag">Farmacéutico · Campaña · Personaje</span><span class="pj__name pj__logo"><img src="Imagenes/logos-marcas/gamaderm.png" alt="Gamaderm"></span><span class="pj__desc">Campaña "Despídete de los piojos".</span></span>
       </a></li>
       <li data-cat="farma"><a class="pj__card pj--adorem" href="proyecto-adorem.html">
-        <span class="pj__media"><img src="Imagenes/_galeria/adorem-4.jpg" alt="Cajas de Adorem Baby sobre fondo verde suave" loading="lazy"></span>
+        <span class="pj__media"><img src="Imagenes/_galeria/adorem-4.jpg" alt="Cajas de Adorem Baby sobre fondo verde suave" loading="lazy"><video class="pj__hover" data-src="Imagenes/Adorem/web/hover.mp4" muted loop playsinline disablepictureinpicture preload="none" aria-hidden="true"></video></span>
         <span class="pj__body"><span class="pj__tag">Farmacéutico · Campaña · 3D</span><span class="pj__name pj__logo pj__logo--tall"><img src="Imagenes/logos-marcas/adorem.png" alt="Adorem Baby"></span><span class="pj__desc">Campaña "Alivio suave, confianza real".</span></span>
       </a></li>
       <li data-cat="behance"><a class="pj__card pj--bh" href="https://www.behance.net/gallery/234054349/Diseno-UXUI-Arbol-de-competencias" target="_blank" rel="noopener">
@@ -423,7 +423,7 @@
 </dialog>
 
 
-<script src="js/script.js?v=8"></script>
-<script src="js/galeria.js?v=6"></script>
+<script src="js/script.js?v=9"></script>
+<script src="js/galeria.js?v=7"></script>
 </body>
 </html>

@@ -72,3 +72,31 @@
     cards.forEach(c => io.observe(c));
   }
 })();
+
+// Volver desde un proyecto: recuerda en qué parte de la lista estaba y qué filtro tenía
+(() => {
+  const KEY = "pf-vuelta";
+  document.querySelectorAll("a.pj__card[href$='.html'], a.feat[href$='.html']").forEach(a =>
+    a.addEventListener("click", () => {
+      try {
+        const f = document.querySelector(".pj__tab.is-on")?.dataset.f || "todos";
+        const top = a.getBoundingClientRect().top;
+        sessionStorage.setItem(KEY, JSON.stringify({ href: a.getAttribute("href"), top, f }));
+      } catch {}
+    }));
+  const back = performance.getEntriesByType?.("navigation")[0]?.type === "back_forward";
+  if (location.hash !== "#lista" && !back) return;
+  let d = null;
+  try { d = JSON.parse(sessionStorage.getItem(KEY)); sessionStorage.removeItem(KEY); } catch {}
+  if (!d && location.hash !== "#lista") return;
+  document.querySelector(".loader")?.remove();   // al volver no repite la pantalla de carga
+  if (d?.f) document.querySelector(`.pj__tab[data-f="${d.f}"]`)?.click();
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  const go = () => {
+    const card = d && document.querySelector(`a[href="${CSS.escape(d.href)}"]`);
+    if (card) scrollTo(0, card.getBoundingClientRect().top + scrollY - d.top);
+    else document.getElementById("lista")?.scrollIntoView();
+  };
+  go();
+  addEventListener("load", () => { go(); setTimeout(go, 350); });
+})();

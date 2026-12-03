@@ -78,7 +78,7 @@
 
 <nav class="cs-nav" aria-label="Proyecto">
   <a href="index.html" aria-label="Inicio"><img src="logo/Logo%20(1).png" alt=""></a>
-  <a class="cs-back" href="index.html#proyectos">← Volver a proyectos</a>
+  <a class="cs-back" href="index.html#lista">← Volver a proyectos</a>
 </nav>
 
 <header class="cs-hero">
@@ -194,7 +194,7 @@
 <section class="cs-end">
   <p>¿Te gustó el proyecto? Hablemos.</p>
   <a class="btn-line" href="index.html#contacto">Contacto</a>
-  <a class="btn-line" href="index.html#proyectos">Ver más proyectos</a>
+  <a class="btn-line" href="index.html#lista">Ver más proyectos</a>
 </section>
 
 <footer class="footer">
@@ -205,6 +205,12 @@
 <script>
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); } }), { threshold: .12 });
   document.querySelectorAll("[data-in]").forEach(el => io.observe(el));
+</script>
+<script>
+  // "Volver a proyectos": si vienes del portafolio, regresa al mismo punto de la lista
+  document.querySelectorAll('a[href="index.html#lista"]').forEach(a => a.addEventListener("click", e => {
+    try { if (document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1) { e.preventDefault(); history.back(); } } catch {}
+  }));
 </script>
 </body>
 </html>

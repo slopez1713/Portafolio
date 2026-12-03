@@ -156,6 +156,8 @@ a.pj__card:hover .pj__media img, a.pj__card:hover .pj__media video { transform: 
 .pj--nox { --bg: linear-gradient(160deg, #0E2A52, #0A1D3A); --acc: #5FD484; }
 .pj--gama { --bg: linear-gradient(160deg, #3A1F63, #26133F); --acc: #C9A6F2; }
 .pj--adorem { --bg: linear-gradient(160deg, #0F4A2B, #0A331E); --acc: #9FE6BD; }
+.pj--cal { --bg: linear-gradient(160deg, #2B2860, #1C1A45); --acc: #D9A548; --ink: #FFFFFF; }
+.pj--cal .pj__name { font-family: var(--body); font-weight: 700; letter-spacing: 0.01em; font-size: clamp(20px, 1.7vw, 24px); }
 .pj--bh { --acc: #9FB7BF; }
 .pj--bh .pj__name { font-family: var(--body); font-weight: 600; letter-spacing: 0.01em; font-size: 18px; }
 .pj__more { margin-top: clamp(24px, 3vw, 40px); }
