@@ -210,7 +210,7 @@
       "My visual reading of a song about distance: concept, art direction and motion design.",
     "Recreación animada del proceso de edición de ESTRANGED": "Animated recreation of the ESTRANGED editing process",
     // Cuadrícula de proyectos y filtros
-    "Filtrar proyectos": "Filter projects", "Proyecto destacado": "Featured project",
+    "Filtrar proyectos": "Filter projects", "Motion · IA · Proceso": "Motion · AI · Process", "Ver detrás de cámaras": "See behind the scenes", "Cerrar": "Close", "Proyecto destacado": "Featured project",
     "Todos": "All", "Personales": "Personal", "IA y motion": "AI & motion",
     "Branding · 3D · Motion": "Branding · 3D · Motion",
     "Perfume masculino inspirado en la pantera negra.": "Men's fragrance inspired by the black panther.",

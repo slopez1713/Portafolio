@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&family=Space+Grotesk:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500&family=Bitter:wght@800&family=Anton&display=swap">
 <link rel="stylesheet" href="css/styles.css">
-<link rel="stylesheet" href="css/galeria.css?v=6">
+<link rel="stylesheet" href="css/galeria.css?v=7">
 </head>
 <body>
 <script>document.documentElement.classList.add("js")</script>
@@ -270,18 +270,14 @@
         <span class="pj__media"><img src="Imagenes/Sua/cover.jpg?v=5" alt="Latas de SUA: BARRO, ORO y CÓNDOR" loading="lazy"></span>
         <span class="pj__body"><span class="pj__tag">Branding · Empaque · Ilustración</span><span class="pj__name">SUA</span><span class="pj__desc">Cerveza artesanal inspirada en el sol de los Andes.</span></span>
       </a></li>
-      <li data-cat="ia"><div class="pj__card pj--ia pj--static">
+      <li data-cat="ia"><button class="pj__card pj--ia" type="button" data-open="mia" aria-haspopup="dialog">
         <span class="pj__media"><video src="Imagenes/MotionIA/tarjeta.mp4" poster="Imagenes/MotionIA/cover.jpg" autoplay muted loop playsinline disablepictureinpicture aria-label="Fragmento de mi video sobre la IA como herramienta"></video></span>
-        <span class="pj__body"><span class="pj__tag">Motion · IA</span><span class="pj__name">MOTION CON IA</span><span class="pj__desc">Integro inteligencia artificial en mi flujo creativo para explorar nuevas posibilidades, optimizar tareas y potenciar el resultado audiovisual, sin perder el control creativo.</span></span>
-      </div></li>
+        <span class="pj__body"><span class="pj__tag">Motion · IA · Proceso</span><span class="pj__name">MOTION CON IA</span><span class="pj__desc">Integro inteligencia artificial en mi flujo creativo para explorar nuevas posibilidades, optimizar tareas y potenciar el resultado audiovisual, sin perder el control creativo.</span><span class="pj__more-link">Ver detrás de cámaras</span></span>
+      </button></li>
       <li data-cat="ia"><a class="pj__card pj--ia" href="proyecto-estranged.html">
         <span class="pj__media"><video src="Imagenes/Estranged/tarjeta.mp4" poster="Imagenes/Estranged/tarjeta.jpg" autoplay muted loop playsinline disablepictureinpicture preload="none" aria-label="Recreación animada del proceso de edición de ESTRANGED"></video></span>
         <span class="pj__body"><span class="pj__tag">Dirección de arte · Motion · IA</span><span class="pj__name">ESTRANGED</span><span class="pj__desc">Mi lectura visual de una canción sobre la distancia.</span></span>
       </a></li>
-      <li data-cat="ia"><div class="pj__card pj--ia pj--static">
-        <span class="pj__media"><video src="Imagenes/MotionIA/monitor.mp4" poster="Imagenes/MotionIA/monitor.jpg" autoplay muted loop playsinline disablepictureinpicture aria-label="Proceso de edición en Premiere y animación en After Effects"></video></span>
-        <span class="pj__body"><span class="pj__tag">Proceso · Premiere · After Effects</span><span class="pj__name">DETRÁS DE CÁMARAS</span><span class="pj__desc">Cada detalle tiene un proceso: edición, composición y animación en Premiere Pro y After Effects, con herramientas de IA que complementan mi flujo de trabajo.</span></span>
-      </div></li>
       <li data-cat="farma"><a class="pj__card pj--nox" href="proyecto-noxpirin.html">
         <span class="pj__media"><img src="Imagenes/_galeria/noxpirin-4.jpg" alt="Empaques de Noxpirin Noche en escena verde" loading="lazy"></span>
         <span class="pj__body"><span class="pj__tag">Farmacéutico · Campaña · 3D</span><span class="pj__name pj__logo"><img src="Imagenes/logos-marcas/noxpirin.png" alt="Noxpirin"></span><span class="pj__desc">Campaña "Descansa mejor, despierta renovado".</span></span>
@@ -313,6 +309,25 @@
     </ul>
     <a class="btn-line pj__more" href="https://www.behance.net/alejandrol723a" target="_blank" rel="noopener">Ver perfil completo en Behance</a>
   </div>
+
+  <!-- Motion con IA: se abre desde su tarjeta. Videos en loop y sin pausa -->
+  <dialog class="mia" id="mia" aria-labelledby="mia-title">
+    <button class="mia__close" type="button" aria-label="Cerrar">×</button>
+    <div class="mia__grid">
+      <div class="mia__item">
+        <span class="mia__media"><video src="Imagenes/MotionIA/tarjeta.mp4" poster="Imagenes/MotionIA/cover.jpg" muted loop playsinline disablepictureinpicture aria-label="Fragmento de mi video sobre la IA como herramienta"></video></span>
+        <span class="pj__tag">Motion · IA</span>
+        <h3 class="mia__name" id="mia-title">MOTION CON IA</h3>
+        <p class="mia__desc">Integro inteligencia artificial en mi flujo creativo para explorar nuevas posibilidades, optimizar tareas y potenciar el resultado audiovisual, sin perder el control creativo.</p>
+      </div>
+      <div class="mia__item">
+        <span class="mia__media"><video src="Imagenes/MotionIA/monitor.mp4" poster="Imagenes/MotionIA/monitor.jpg" muted loop playsinline disablepictureinpicture preload="none" aria-label="Proceso de edición en Premiere y animación en After Effects"></video></span>
+        <span class="pj__tag">Proceso · Premiere · After Effects</span>
+        <h3 class="mia__name">DETRÁS DE CÁMARAS</h3>
+        <p class="mia__desc">Cada detalle tiene un proceso: edición, composición y animación en Premiere Pro y After Effects, con herramientas de IA que complementan mi flujo de trabajo.</p>
+      </div>
+    </div>
+  </dialog>
 </section>
 
 <!-- Contacto -->
@@ -408,7 +423,7 @@
 </dialog>
 
 
-<script src="js/script.js?v=6"></script>
-<script src="js/galeria.js?v=4"></script>
+<script src="js/script.js?v=7"></script>
+<script src="js/galeria.js?v=5"></script>
 </body>
 </html>

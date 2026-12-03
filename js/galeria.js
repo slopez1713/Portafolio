@@ -36,3 +36,16 @@
   tabs.forEach(t => t.addEventListener("click", () => show(t.dataset.f)));
   show("todos");
 })();
+
+// Motion con IA: la tarjeta abre una ventana con mi video y el detrás de cámaras
+(() => {
+  const dlg = document.getElementById("mia");
+  const btn = document.querySelector('[data-open="mia"]');
+  if (!dlg || !btn || typeof dlg.showModal !== "function") return;
+  const vids = [...dlg.querySelectorAll("video")];
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  btn.addEventListener("click", () => { dlg.showModal(); if (!calm) vids.forEach(v => v.play().catch(() => {})); });
+  dlg.querySelector(".mia__close").addEventListener("click", () => dlg.close());
+  dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+  dlg.addEventListener("close", () => vids.forEach(v => v.pause()));
+})();
