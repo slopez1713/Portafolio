@@ -30,7 +30,9 @@
       e.target.classList.add("is-in");
       io.unobserve(e.target);
     });
-  }, { threshold: 0.2 });
+  // Se activa en cuanto el bloque asoma por abajo (no por porcentaje): así los bloques muy altos,
+  // como la lista de proyectos en el celular, también aparecen.
+  }, { threshold: 0, rootMargin: "0px 0px -12% 0px" });
   document.querySelectorAll("[data-reveal]").forEach(el => io.observe(el));
 
   // 2b'. Proyectos: arma cada fila del collage. Las piezas se repiten dentro del grupo
