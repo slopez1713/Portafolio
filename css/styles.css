@@ -380,7 +380,7 @@ html { scroll-padding-top: 72px; }   /* al saltar a una sección, el título no 
   line-height: 1.05;
   letter-spacing: 0.18em; text-transform: uppercase;
 }
-/* Cuadrícula de filetes finos (no tarjetas): 3 columnas, el servicio principal ocupa dos */
+/* Cuadrícula de filetes finos (no tarjetas): 3 columnas iguales, 2 filas */
 .services__list {
   list-style: none; margin: 0; padding: 0;
   display: grid;
@@ -397,7 +397,6 @@ html { scroll-padding-top: 72px; }   /* al saltar a una sección, el título no 
   border-bottom: 1px solid var(--line);
   transition: background-color 250ms var(--ease-out);
 }
-.service:first-child { grid-column: span 2; }
 .service:hover { background-color: rgba(255, 255, 255, 0.03); }
 .service__n {
   font-family: var(--wide);
@@ -409,7 +408,6 @@ html { scroll-padding-top: 72px; }   /* al saltar a una sección, el título no 
 .service:hover .service__n { color: var(--teal-dark); }
 @media (max-width: 900px) {
   .services__list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .service:first-child { grid-column: 1 / -1; }
 }
 @media (max-width: 560px) {
   .services__list { grid-template-columns: minmax(0, 1fr); }
